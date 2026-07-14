@@ -119,6 +119,33 @@
     font-size: 15.5px;
     line-height: 1.85;
   }
+  /* ===== 📐 三问注解框(怎么算 · 为什么 · 结果)===== */
+  .anno-box {
+    background: #fffdf8;
+    border: 1px solid #e6d9b8;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    padding: 12px 16px;
+    margin: 10px 0 4px;
+    font-size: 13px;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .anno-box .anno-title {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 13.5px;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+  }
+  .anno-box p { margin: 4px 0; }
+  .anno-box .anno-k {
+    display: inline-block;
+    color: var(--gold);
+    font-weight: 700;
+    margin-right: 8px;
+    min-width: 56px;
+  }
   /* Tables */
   table {
     width: 100%;
@@ -2515,6 +2542,20 @@
     🧪 <em>跨语境说明</em>：示例角色苍岚的 canonical 项目是<strong>买断制无命座</strong>的《孤刃行》。本稿把她<strong>移植到 gacha 示例项目《星澜纪》</strong>下，专门演示 gacha 的命座 / 养成物 / 属性投放设计 + 数值验证；与买断制原版（苍岚-战斗设计.md）是两个语境，不要混读。<br><br>
     <em>角色基础机制</em>：势 / 一闪 / 凝势 沿用原版（基础动作 / 招式明细见角色主设计稿），本稿只展开「效果 + 养成 + 数值」三层。
   </div>
+  <h3>操作循环示意图（C0 ／ 满配对照）</h3>
+  <ul>
+    <li><strong>短轴</strong>：普攻 4 段（回 1 势）→ 凝势补到 2–3 层 → 看破绽放斩势</li>
+    <li><strong>长轴</strong>：弹反 / 完美闪避攒势 + 普攻铺垫 → Boss 大破绽 → 凝满 4 层 → <strong>破势·一闪处决</strong> → 终结技「奔雷」收尾</li>
+    <li><strong>心法</strong>：用防御操作（闪 / 弹）反哺进攻资源；在 Boss 破绽窗精准塞一记满势一闪</li>
+  </ul>
+  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:16px 0;">
+    <svg viewBox="0 0 760 428" width="100%" role="img" aria-label="苍岚 C0 操作循环：普攻末段、长按凝势、闪避弹反三条渠道向中央势计量池注势，势二到三层走斩势泄压出口，凝满四层走破绽窗一闪处决，奔雷收尾后循环重启"><defs><marker id="cl0" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#64748b"/></marker><marker id="cl0g" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker></defs><rect x="83" y="44" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="125" y="65" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 开始</text><line x1="125" y1="76" x2="125" y2="96" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><rect x="40" y="100" width="170" height="56" rx="9" fill="#eef1f4" stroke="#94a3b8"/><text x="125" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#334155" font-family="Consolas,monospace">A 普攻 4 段</text><text x="125" y="143" text-anchor="middle" font-size="11" fill="#5a6578">末段 +1 势</text><rect x="40" y="180" width="170" height="56" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="125" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">长按 E 凝势</text><text x="125" y="223" text-anchor="middle" font-size="11" fill="#3b6db0">快速蓄 · 越高移速越慢</text><rect x="40" y="260" width="170" height="56" rx="9" fill="#d9f0e5" stroke="#2e8b6f"/><text x="125" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#0d5c44" font-family="Consolas,monospace">闪避 · 弹反</text><text x="125" y="303" text-anchor="middle" font-size="11" fill="#2e8b6f">成功 +1 势</text><line x1="210" y1="128" x2="296" y2="128" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><line x1="210" y1="208" x2="296" y2="208" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><line x1="210" y1="288" x2="296" y2="288" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><rect x="300" y="100" width="140" height="216" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/><text x="370" y="200" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">【势】0 — 4</text><text x="370" y="222" text-anchor="middle" font-size="11" fill="#3b6db0">蓄到几层放?</text><rect x="560" y="108" width="160" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="640" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">E 斩势</text><text x="640" y="151" text-anchor="middle" font-size="11" fill="#3b6db0">突进斩 · 日常泄压</text><line x1="440" y1="134" x2="556" y2="134" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><text x="498" y="125" text-anchor="middle" font-size="10.5" fill="#5a6578">势 2~3 层</text><text x="640" y="184" text-anchor="middle" font-size="10.5" fill="#5a6578">泄压后回到铺垫 ↺</text><rect x="560" y="208" width="160" height="56" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="640" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">满势 一闪</text><text x="640" y="251" text-anchor="middle" font-size="11" fill="#b45309">处决 · 大削韧</text><line x1="440" y1="236" x2="556" y2="236" stroke="#b45309" stroke-width="2" marker-end="url(#cl0g)"/><text x="498" y="227" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">满 4 层 · 破绽窗</text><rect x="560" y="320" width="160" height="56" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="640" y="344" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">Q 奔雷</text><text x="640" y="363" text-anchor="middle" font-size="11" fill="#b45309">能量满 · 全屏收尾</text><line x1="640" y1="264" x2="640" y2="316" stroke="#b45309" stroke-width="2" marker-end="url(#cl0g)"/><text x="648" y="294" text-anchor="start" font-size="10.5" fill="#5a6578">处决 · 接收尾</text><path d="M560,348 H12 V128 H36" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#cl0)"/><text x="300" y="366" text-anchor="middle" font-size="10.5" fill="#5a6578">循环重启 ↺</text><text x="20" y="396" font-size="10.5" fill="#5a6578">脚注：势只在释放 / 切人时清空；凝势期间可缓移、减伤 20%，但势越高移速越慢（4 层剩 ~30% 移速）—— 蓄放博弈的代价面。</text><text x="20" y="414" font-size="10.5" fill="#5a6578">图例：绿 ＝ 开始 · 中央 ＝ 势计量池（三渠道注入 · 按层数走不同出口）· 金 ＝ 爆发线。</text></svg>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">▲ C0 基础循环：三渠道注势 → 势计量池 → 按层出口（斩势泄压 ／ 满势一闪 → 奔雷收尾）。点击图片可放大。</div>
+  </div>
+  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:16px 0;">
+    <svg viewBox="0 0 760 546" width="100%" role="img" aria-label="苍岚满配操作循环：三渠道注势提速，势计量池不变，满四层或易伤窗触发一闪，金色虚线框强调 C6 一闪与奔雷态之间瞬满再一闪的连锁环，奔雷收尾循环重启"><defs><marker id="clf" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#64748b"/></marker><marker id="clfg" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker></defs><rect x="83" y="44" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="125" y="65" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 开始</text><line x1="125" y1="76" x2="125" y2="96" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><rect x="40" y="100" width="170" height="56" rx="9" fill="#eef1f4" stroke="#94a3b8"/><text x="125" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#334155" font-family="Consolas,monospace">A 普攻</text><text x="125" y="143" text-anchor="middle" font-size="11" fill="#5a6578">+1 势</text><rect x="40" y="180" width="170" height="56" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="125" y="204" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">长按 E 凝势</text><text x="125" y="223" text-anchor="middle" font-size="11" fill="#3b6db0">C1：回势 +15%</text><rect x="40" y="260" width="170" height="56" rx="9" fill="#d9f0e5" stroke="#2e8b6f"/><text x="125" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#0d5c44" font-family="Consolas,monospace">闪避 · 弹反</text><text x="125" y="303" text-anchor="middle" font-size="11" fill="#2e8b6f">C4：回 2 势</text><line x1="210" y1="128" x2="296" y2="128" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><line x1="210" y1="208" x2="296" y2="208" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><line x1="210" y1="288" x2="296" y2="288" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><rect x="300" y="100" width="140" height="216" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/><text x="370" y="200" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">【势】0 — 4</text><text x="370" y="222" text-anchor="middle" font-size="11" fill="#3b6db0">注势提速 · 博弈不变</text><rect x="560" y="100" width="160" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="640" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">E 斩势</text><text x="640" y="143" text-anchor="middle" font-size="11" fill="#3b6db0">C3：+2 级</text><line x1="440" y1="126" x2="556" y2="126" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><text x="498" y="117" text-anchor="middle" font-size="10.5" fill="#5a6578">势 2~3 层</text><text x="548" y="181" text-anchor="start" font-size="10.5" font-weight="700" fill="#b45309">C6 连锁环 · 满配新增 ▼</text><rect x="548" y="188" width="184" height="186" rx="10" fill="none" stroke="#b45309" stroke-width="1.4" stroke-dasharray="7 5"/><rect x="560" y="196" width="160" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="640" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">满势 一闪</text><text x="640" y="239" text-anchor="middle" font-size="11" fill="#b45309">止水4件：+40% 伤害</text><line x1="440" y1="226" x2="556" y2="226" stroke="#b45309" stroke-width="2" marker-end="url(#clfg)"/><text x="498" y="217" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">满 4 层 / 易伤窗</text><rect x="560" y="304" width="160" height="62" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="640" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">【奔雷态】3s</text><text x="640" y="347" text-anchor="middle" font-size="11" fill="#b45309">C6：普攻附雷光·凝势瞬满</text><line x1="600" y1="256" x2="600" y2="300" stroke="#b45309" stroke-width="2" marker-end="url(#clfg)"/><line x1="680" y1="300" x2="680" y2="260" stroke="#b45309" stroke-width="2" marker-end="url(#clfg)"/><text x="640" y="286" text-anchor="middle" font-size="10" font-weight="700" fill="#b45309">瞬满·再一闪</text><rect x="560" y="418" width="160" height="56" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="640" y="442" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">Q 奔雷</text><text x="640" y="461" text-anchor="middle" font-size="11" fill="#b45309">奔雷4件：暴伤+30%/6s</text><line x1="640" y1="374" x2="640" y2="414" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><text x="648" y="398" text-anchor="start" font-size="10.5" fill="#5a6578">能量满收尾</text><path d="M560,446 H12 V128 H36" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#clf)"/><text x="300" y="464" text-anchor="middle" font-size="10.5" fill="#5a6578">循环重启 ↺</text><text x="20" y="494" font-size="10.5" fill="#5a6578">满配核心变化：结构性新增只有 C6 连锁环（金色虚线框）—— 一闪 → 奔雷态 → 凝势瞬满 → 再一闪；</text><text x="20" y="512" font-size="10.5" fill="#5a6578">奔雷态不可被其间的一闪重复触发（链深一层）。</text><text x="20" y="530" font-size="10.5" fill="#5a6578">其余是节奏 rider：C4 注势提速一倍、C1 回势 +15%、C2 处决放宽到易伤窗、C3 / C5 技能等级。</text></svg>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">▲ 满配（C6 ＋ 双套装）对照：与 C0 形状接近正是苍岚命座的特点 —— 偏节奏 rider（C4 提速、C2 松绑、C1 / C3 / C5 数值），<strong>结构性新增只有金色虚线框里的 C6 连锁环</strong>。点击图片可放大。</div>
+  </div>
   <aside class="note-aside" data-key="note-philosophy">
     <div class="note-label">📝 评审备注 · 壹<span class="clear-btn" data-clear="note-philosophy">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
@@ -2533,7 +2574,7 @@
       <tr><td>闪避反击</td><td>对敌浮空</td><td>控制</td></tr>
       <tr><td>凝势（核心特殊技）</td><td>自身「止水」减伤 20% + 势 stack（每层 −移速）</td><td>stacking buff（带权衡）</td></tr>
       <tr><td>斩势 1–3 层</td><td>对敌削韧</td><td>削韧 debuff</td></tr>
-      <tr><td>破势·一闪（4 层）</td><td>大削韧 + 穿透 + 对破韧 / 倒地目标处决标记</td><td>条件处决</td></tr>
+      <tr><td>破势·一闪（4 层）</td><td>大削韧 + 穿透 + 对破韧 / 倒地目标直接触发处决</td><td>条件处决</td></tr>
       <tr><td>弹反成功</td><td>自身回 1 势 + 对敌硬直</td><td>资源 + 控制</td></tr>
       <tr><td>终结技·奔雷</td><td>自身霸体 + AOE 雷光</td><td>自 buff + 群伤</td></tr>
     </tbody>
@@ -2557,7 +2598,18 @@
       <tr><td>C3</td><td>一闪 / 斩势 +2 级</td><td>数值</td></tr>
       <tr><td>C4</td><td>完美闪避 / 弹反回 2 势（原 1）</td><td>循环提速（效果改）</td></tr>
       <tr><td>C5</td><td>终结技 +2 级</td><td>数值</td></tr>
-      <tr><td><strong>C6</strong></td><td>满势一闪后入「奔雷态」3s：普攻附雷光范围斩 + 凝势瞬满</td><td><strong>鲸鱼勋章（机制变质）</strong></td></tr>
+      <tr><td><strong>C6</strong></td><td>满势一闪后入「奔雷态」3s：普攻附雷光范围斩 + 凝势瞬满；奔雷态<strong>不可被其间打出的一闪重复触发</strong>（内置冷却，链深一层）</td><td><strong>鲸鱼勋章（机制变质）</strong></td></tr>
+    </tbody>
+  </table>
+  <h3>连点节奏（玩家实际购买里程碑 · 示例口径）</h3>
+  <p style="font-size:12.5px;color:var(--muted);">连点包怎么分由<strong>项目商业化设计</strong>定，此处按《星澜纪》常见节奏（1＋2 ／ 3＋4 ／ 5 ／ 6）示例；累计增益与「陆 · 数值建模验证」曲线同源。</p>
+  <table>
+    <thead><tr><th>连点包</th><th>主题</th><th>累计增益</th><th>同轴检查</th></tr></thead>
+    <tbody>
+      <tr><td>1＋2 命连点</td><td>回势小补 ＋ 处决松绑（体验包）</td><td>+18%</td><td>✅ C1 回势轴 ＋ C2 触发条件轴，不同轴</td></tr>
+      <tr><td>＋3＋4 命</td><td>一闪等级 ＋ 循环提速</td><td>+34%</td><td>⚠→✅ C4 与 C1 跨包同回势轴：极限攒速 ≤ 2.0 × C0 天花板；C3 与止水 4 件同一闪轴 ≈ +52%（均见「伍」审计）</td></tr>
+      <tr><td>＋5 命</td><td>终结技数值</td><td>+42%</td><td>✅ 与奔雷 2 件同终结技轴，合计量小</td></tr>
+      <tr><td>＋6 命</td><td>奔雷态质变（收官）</td><td>+95%</td><td>⚠→✅ 与 C4 跨包同「处决频率」轴（C4 提速 ＋ C6 瞬满连放）—— 受满 4 层节流与奔雷态不可重复触发钳制（见「伍」审计）；不加码一闪伤害轴</td></tr>
     </tbody>
   </table>
   <aside class="note-aside" data-key="note-overview">
@@ -2584,10 +2636,24 @@
 </section>
 
 <section id="bind">
-  <h2>伍 · 属性投放 · 资源「势」· 操作循环</h2>
-  <p style="font-size: 14px; color: var(--muted);">怎么堆词条、势怎么转、循环怎么打 —— 落地 / 养成向。</p>
+  <h2>伍 · 属性投放与堆叠审计 · 资源「势」</h2>
+  <p style="font-size: 14px; color: var(--muted);">怎么堆词条、势怎么转 —— 落地 / 养成向（操作循环图已按阅读顺序前置到「壹」）。</p>
 
-  <h3>属性投放（输出 · 单体）</h3>
+  <h3>属性投放（谁吃到 · 来源与量）</h3>
+  <table>
+    <thead><tr><th>谁吃到</th><th>属性</th><th>来源与量</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="6">仅自己</td><td>一闪伤害</td><td>止水 4 件 +40% ‖ C3 一闪 / 斩势 +2 级（≈ +12%）</td></tr>
+      <tr><td>暴击伤害</td><td>词条 130%（面板主力）‖ 奔雷 4 件 +30%（终结技后 6s，窗口型）</td></tr>
+      <tr><td>回势效率</td><td>C1 凝势回势 +15% ‖ C4 防御回 2 势（经济细节见下节「势」）</td></tr>
+      <tr><td>削韧</td><td>机制自带：斩势按层递增 · 一闪大削韧 ‖ 止水 4 件：下记一闪 +50% 削韧 —— 词条不主堆击破赛道</td></tr>
+      <tr><td>减伤</td><td>凝势「止水」20%（机制）‖ 止水 2 件 +10% → 凝势期间合计 30%</td></tr>
+      <tr><td>终结技伤害</td><td>C5 终结技 +2 级 ‖ 奔雷 2 件 +15%</td></tr>
+      <tr><td>敌人身上</td><td>—</td><td>无标记 / DoT 类投放（纯直伤，区别于标记 / 引爆型角色）</td></tr>
+      <tr><td>配队</td><td>—</td><td>无全队数值投放（单体输出定位；协同价值走队伍搭配层）</td></tr>
+    </tbody>
+  </table>
+  <h3>面板词条优先级（输出 · 单体）</h3>
   <table>
     <thead><tr><th>词条</th><th>优先级</th><th>说明</th></tr></thead>
     <tbody>
@@ -2599,12 +2665,50 @@
     </tbody>
   </table>
   <p style="font-size:13.5px;color:var(--muted);">→ 一句话：<strong>暴击赛道 + 攻击力</strong>，不碰增伤（避免稀释），充能够用即可。</p>
-  <p style="font-size:12.5px;color:var(--muted);"><strong>为什么 CR : CD = 1 : 2</strong>：暴击乘区 ≈ 1 + 暴击率 × 暴击伤害；双爆词条总量固定时，<strong>CR : CD = 1 : 2 令 CR × CD 期望最大</strong>。<strong>算例</strong>（同词条预算）：65% / 130% → 1 + 0.65 × 1.30 = <strong>1.845</strong>；90% / 80% → 1 + 0.90 × 0.80 = 1.72 —— 前者更高，故按 1 : 2 堆。</p>
+  <div class="anno-box">
+    <div class="anno-title">📐 CR : CD ＝ 1 : 2 · 为什么 · 算例</div>
+    <p><span class="anno-k">为什么</span>暴击乘区 ≈ 1 + 暴击率 × 暴击伤害；双爆词条总量固定时，<strong>CR : CD = 1 : 2 令 CR × CD 期望最大</strong>。</p>
+    <p><span class="anno-k">算例</span>（同词条预算）65% / 130% → 1 + 0.65 × 1.30 = <strong>1.845</strong>；90% / 80% → 1 + 0.90 × 0.80 = 1.72 —— 前者更高，故按 1 : 2 堆。</p>
+  </div>
+
+  <h3>属性堆叠审计（极限同刻）</h3>
+  <p style="font-size:13.5px;color:var(--muted);">把技能效果 ＋ 命座 ＋ 套装投向同一属性的条目<strong>同刻叠满取最坏情况</strong>逐线核对 —— 命座是玩家花钱抽的，同轴总量必须显式审计（写法见 <code>effect-progression-design.md § 三</code>）。</p>
+  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:14px 0;">
+    <svg viewBox="0 0 860 272" width="100%" role="img" aria-label="苍岚属性极限堆叠横条：一闪伤害套装四十加命座十二合计五十二；暴击伤害词条一百三十常驻加套装三十窗口，窗口期一百六十；回势效率命座两段合计约一百，不超过C0两倍的理论天花板"><g font-size="11.5" fill="#5a6578"><rect x="170" y="10" width="11" height="11" fill="#64748b"/><text x="186" y="20">面板词条</text><rect x="290" y="10" width="11" height="11" fill="#1e40af"/><text x="306" y="20">命座</text><rect x="380" y="10" width="11" height="11" fill="#b45309"/><text x="396" y="20">养成物套装</text></g><line x1="170" y1="40" x2="170" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="170" y="230" text-anchor="middle" font-size="10" fill="#5a6578">0%</text><line x1="255" y1="40" x2="255" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="255" y="230" text-anchor="middle" font-size="10" fill="#5a6578">25%</text><line x1="340" y1="40" x2="340" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="340" y="230" text-anchor="middle" font-size="10" fill="#5a6578">50%</text><line x1="425" y1="40" x2="425" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="425" y="230" text-anchor="middle" font-size="10" fill="#5a6578">75%</text><line x1="510" y1="40" x2="510" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="510" y="230" text-anchor="middle" font-size="10" fill="#5a6578">100%</text><line x1="595" y1="40" x2="595" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="595" y="230" text-anchor="middle" font-size="10" fill="#5a6578">125%</text><line x1="680" y1="40" x2="680" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="680" y="230" text-anchor="middle" font-size="10" fill="#5a6578">150%</text><line x1="765" y1="40" x2="765" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="765" y="230" text-anchor="middle" font-size="10" fill="#5a6578">175%</text><text x="160" y="69" text-anchor="end" font-size="12.5" fill="#1f2937">一闪伤害</text><rect x="170" y="52" width="136" height="26" fill="#b45309"/><text x="238" y="69" text-anchor="middle" font-size="10" fill="#ffffff">止水 40</text><rect x="307" y="52" width="41" height="26" fill="#1e40af"/><text x="327" y="48" text-anchor="middle" font-size="9.5" fill="#1e40af">C3 12</text><text x="358" y="69" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">＝ +52%</text><text x="160" y="125" text-anchor="end" font-size="12.5" fill="#1f2937">暴击伤害</text><rect x="170" y="108" width="442" height="26" fill="#64748b"/><text x="391" y="125" text-anchor="middle" font-size="10" fill="#ffffff">词条 130（常驻）</text><rect x="612" y="108" width="102" height="26" fill="#b45309"/><text x="663" y="125" text-anchor="middle" font-size="10" fill="#ffffff">奔雷 30</text><text x="724" y="125" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">＝ 160%（窗口期）</text><text x="160" y="181" text-anchor="end" font-size="12.5" fill="#1f2937">回势效率</text><rect x="170" y="164" width="51" height="26" fill="#1e40af"/><text x="195" y="160" text-anchor="middle" font-size="9.5" fill="#1e40af">C1 15</text><rect x="223" y="164" width="289" height="26" fill="#1e40af"/><text x="368" y="181" text-anchor="middle" font-size="10" fill="#ffffff">C4 回 2 势 ≈ 85（占位）</text><text x="522" y="181" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">≈ +100%（≙ ≤ 2.0 × C0 天花板）</text><text x="20" y="246" font-size="10.5" fill="#5a6578">注：C4 只把闪避 / 弹反渠道回势翻倍，全防御渠道打法到顶（+100% ＝ 2.0 × C0），取占位示意；窗口期 ＝ 终结技后 6s。</text><text x="20" y="262" font-size="10.5" fill="#5a6578">削韧走机制 ＋ 止水 4 件（随一闪单发）；减伤 ／ 终结技轴系小额双源（见判定表）；增伤零投放 —— 以上不入图。</text></svg>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">▲ 极限堆叠 · 来源构成：分段按来源着色（面板词条 ／ 命座 ／ 套装），条尾为极限合计；暴伤的套装段（奔雷）为唯一窗口型分段，与常驻分桶。点击图片可放大。</div>
+    <div class="anno-box">
+      <div class="anno-title">📐 属性堆叠审计 · 怎么算 · 为什么 · 结果</div>
+      <p><span class="anno-k">怎么算</span>把机制、命座、套装、面板词条里投向同一属性的条目全部同刻叠满取最坏情况（满势一闪 · 终结技后 6s 暴伤窗 · C1 / C4 提速全开）。</p>
+      <p><span class="anno-k">为什么</span>苍岚的命座 / 套装全部押在「一闪」一个爆发点上（单轨集中）—— 集中型角色一旦同轴失控就是一发爆炸，必须显式核清「那一发」的上界，不能只看单条文案。</p>
+      <p><span class="anno-k">结果</span>七条线全部有界 —— 最高位是暴伤窗口期 160%（窗口型与常驻分桶、频率受终结技充能节流）；回势提速被势上限 4 层消化（极限攒速 ≤ 2.0 × C0）；增伤零投放。极限单发校验（同招对比）：窗口全叠满的一发满势一闪 ≈ 平时一发满势一闪的 <strong>×1.1</strong>（止水 ／ C3 系常驻，唯一窗口增量是奔雷暴伤窗：暴击乘区 1.845 → 2.04）—— 有界健康，无爆炸组合。</p>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th>属性线</th><th>极限构成</th><th>判定</th></tr></thead>
+    <tbody>
+      <tr><td>回势效率</td><td>基础 1 势 ‖ C4 防御回 2 势 ‖ C1 凝势回势 +15% → 极限攒速 ≤ 2.0 × C0（C4 将防御渠道回势翻倍的理论天花板）</td><td>✅ 势上限 4 层封顶，提速只影响循环频率、不破单次伤害上限</td></tr>
+      <tr><td>一闪伤害</td><td>止水 4 件 +40% ‖ C3 +2 级（≈ +12%）→ 同轴合计 ≈ +52%</td><td>✅ 单一爆发点集中投放系流派核心，频率受「满 4 层」节流（C6 奔雷态 3s 凝势瞬满是唯一连放例外 —— 奔雷态不可重复触发，链深一层）</td></tr>
+      <tr><td>暴击伤害</td><td>词条 130% ‖ 奔雷 4 件 +30%（终结技后 6s 窗）→ 窗口期 160%</td><td>✅ 窗口型与常驻分桶；CR 65% 无溢出</td></tr>
+      <tr><td>削韧</td><td>一闪自带大削韧（机制）‖ 止水 4 件 +50%（下记一闪）→ 同一发一闪上的集中投放</td><td>✅ 随一闪频率受满 4 层节流；作用于韧性条，不进伤害乘区</td></tr>
+      <tr><td>减伤</td><td>凝势「止水」20% ‖ 止水 2 件 +10% → 凝势期间 30%</td><td>✅ 姿态限定（仅凝势中生效），非常驻</td></tr>
+      <tr><td>终结技伤害</td><td>C5 +2 级（≈ +6%）‖ 奔雷 2 件 +15% → 同轴合计 ≈ +21%</td><td>✅ 双源小额，频率受充能节流</td></tr>
+      <tr><td>增伤</td><td>无投放（全暴击赛道）</td><td>✅ 零同轴风险，天然避开加法稀释</td></tr>
+    </tbody>
+  </table>
+  <h3>三道兜底机制</h3>
+  <p style="font-size:12.5px;color:var(--muted);">从苍岚自己的机制里提取，有几条写几条（凝势减速属操作张力而非堆叠安全阀，见本章「势」经济节，不计入）。</p>
+  <ul>
+    <li><strong>势上限 4 层硬封顶</strong> —— 回势提速（C1 +15% ／ C4 回 2 势）只加快循环频率，单次一闪的伤害上限不变（行为限幅）。</li>
+    <li><strong>一闪消耗全部 4 势 · 势只在释放 / 切人时清空</strong> —— 爆发点放完即归零（单向阀）；唯一例外是 C6 奔雷态 3s 内凝势瞬满可紧接第二发，且奔雷态不可被其间打出的一闪重复触发（C6 自带内置冷却）—— 链深一层即止。</li>
+    <li><strong>奔雷 4 件暴伤 +30% 是窗口型</strong>（终结技后 6s）—— 与常驻词条分桶，频率受终结技充能节流（时间限幅）。</li>
+  </ul>
+  <div class="philosophy"><strong>整体判定</strong>：苍岚属于「<em>单轨集中</em>」型 —— 全部强化汇入「一闪」一个爆发点，七条属性线全部有界：最高位是暴伤窗口期 160%（窗口型与常驻分桶、受终结技充能节流），回势提速被势上限 4 层封顶消化（极限攒速 ≤ 2.0 × C0），增伤零投放天然避开加法稀释。唯一要盯的是处决频率（满 4 层节流 ＋ C4 提速后的循环时长，C6 奔雷态瞬满是唯一连放例外）。极限单发按同招对比：暴伤窗内的一发满势一闪 ≈ 平时一发满势一闪的 ×1.1，有界无爆炸；「1 势 1.0 → 4 势一闪 3.5×」是「陆」的势层设计倍率，不与堆叠混算。数值不会爆炸，唯一交数值确认的是 C4 提速后的实测循环时长。</div>
 
   <h3>资源「势」经济（0–4 层）</h3>
   <table>
     <thead><tr><th>动作</th><th>势变化</th></tr></thead>
     <tbody>
+      <tr><td>长按凝势</td><td>持续积攒：每 0.4s +1（C1 后回势 +15%）</td></tr>
       <tr><td>普攻 4 段一套</td><td>+1</td></tr>
       <tr><td>完美闪避 / 弹反成功</td><td>+1（C4 后 +2）</td></tr>
       <tr><td>斩势（1–3 层）</td><td>即时消耗，威力随层数</td></tr>
@@ -2613,42 +2717,6 @@
   </table>
   <p style="font-size:13.5px;color:var(--muted);">势<strong>只在释放 / 切人时清空</strong>（不随时间衰减）。<strong>张力</strong>：凝势每层 −移速，蓄越满越脆 → 「再蓄一层博伤害 vs 现在放保安全」。</p>
 
-  <h3>操作循环</h3>
-  <ul>
-    <li><strong>短轴</strong>：普攻 4 段（回 1 势）→ 凝势补到 2–3 层 → 看破绽放斩势</li>
-    <li><strong>长轴</strong>：弹反 / 完美闪避攒势 + 普攻铺垫 → Boss 大破绽 → 凝满 4 层 → <strong>破势·一闪处决</strong> → 终结技「奔雷」收尾</li>
-    <li><strong>心法</strong>：用防御操作（闪 / 弹）反哺进攻资源；在 Boss 破绽窗精准塞一记满势一闪</li>
-  </ul>
-
-  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:16px 0;">
-    <svg viewBox="0 0 720 210" width="100%" style="max-width:680px;display:block;margin:0 auto;" role="img" aria-label="苍岚操作循环流程图：短轴 普攻4段回1势 到 凝势补2到3 到 斩势；长轴 攒势 到 凝满4势 到 破势一闪处决 到 终结技奔雷">
-      <text x="6" y="60" font-size="13" fill="#5a6578">短轴</text>
-      <rect x="60" y="34" width="150" height="48" rx="8" fill="#e8eef5" stroke="#94a3b8"/>
-      <text x="135" y="54" text-anchor="middle" font-size="12.5" fill="#1e40af">普攻 4 段</text>
-      <text x="135" y="71" text-anchor="middle" font-size="11" fill="#5a6578">+1 势</text>
-      <text x="228" y="64" text-anchor="middle" font-size="18" fill="#3b82f6">&#8594;</text>
-      <rect x="246" y="34" width="150" height="48" rx="8" fill="#e8eef5" stroke="#94a3b8"/>
-      <text x="321" y="62" text-anchor="middle" font-size="12.5" fill="#1e40af">凝势补到 2&#8211;3</text>
-      <text x="414" y="64" text-anchor="middle" font-size="18" fill="#3b82f6">&#8594;</text>
-      <rect x="432" y="34" width="130" height="48" rx="8" fill="#fdeecd" stroke="#b45309"/>
-      <text x="497" y="62" text-anchor="middle" font-size="12.5" fill="#b45309">斩势</text>
-      <text x="6" y="160" font-size="13" fill="#5a6578">长轴</text>
-      <rect x="60" y="134" width="126" height="48" rx="8" fill="#e8eef5" stroke="#94a3b8"/>
-      <text x="123" y="154" text-anchor="middle" font-size="12" fill="#1e40af">攒势</text>
-      <text x="123" y="171" text-anchor="middle" font-size="10.5" fill="#5a6578">闪 / 弹 / 普攻</text>
-      <text x="200" y="164" text-anchor="middle" font-size="17" fill="#3b82f6">&#8594;</text>
-      <rect x="214" y="134" width="118" height="48" rx="8" fill="#e8eef5" stroke="#94a3b8"/>
-      <text x="273" y="162" text-anchor="middle" font-size="12" fill="#1e40af">凝满 4 势</text>
-      <text x="346" y="164" text-anchor="middle" font-size="17" fill="#3b82f6">&#8594;</text>
-      <rect x="360" y="134" width="128" height="48" rx="8" fill="#fdeecd" stroke="#b45309"/>
-      <text x="424" y="154" text-anchor="middle" font-size="12" fill="#b45309">破势·一闪</text>
-      <text x="424" y="171" text-anchor="middle" font-size="10.5" fill="#b45309">处决</text>
-      <text x="502" y="164" text-anchor="middle" font-size="17" fill="#3b82f6">&#8594;</text>
-      <rect x="516" y="134" width="138" height="48" rx="8" fill="#dbeafe" stroke="#1e40af"/>
-      <text x="585" y="162" text-anchor="middle" font-size="12" fill="#1e40af">终结技·奔雷</text>
-    </svg>
-    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">&#9650; 短轴日常铺垫；长轴在 Boss 破绽窗凑满 4 势打出<strong>破势·一闪处决</strong>，终结技收尾。<span style="color:#b45309;">金框 = 核心爆发点</span>。</div>
-  </div>
   <aside class="note-aside" data-key="note-bind">
     <div class="note-label">📝 评审备注 · 伍<span class="clear-btn" data-clear="note-bind">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
@@ -2696,12 +2764,31 @@
       </g>
       <text x="20" y="30" font-size="12" fill="#5a6578">累计强度指数（C0=100）</text>
     </svg>
-    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.75;">
-      ▲ 命座养成曲线（金点 = 质变跳点 C2 / C6）。<br>
-      <strong>怎么算</strong>：每命座效果折算成对「循环 DPS」的增益 %，在 C0 = 100 基准上累乘成累计指数（乘区式 技能 × 增伤 × 暴击，守方乘区归一化为 1）。<br>
-      <strong>为什么这么算</strong>：C2 / C6 做质变跳点（付费拐点 + 鲸鱼勋章），其余平滑补，符合 5 段付费哲学。<br>
-      <strong>算的过程</strong>：C1 回势 +15% → 循环约 +5% → <strong>105</strong>；C2 处决放宽 → 均摊约 +12% → <strong>118</strong>；C3 技能 +2 级 → +6% → <strong>125</strong>；C4 回势 ×2 → +7% → <strong>134</strong>；C5 技能 +2 级 → +6% → <strong>142</strong>；C6 奔雷态 → +37% → <strong>195</strong>。<br>
-      <strong>结果</strong>：195 ÷ 100 = <strong>满命 +95%</strong>，落 +80~120% 健康区。
+    <div class="anno-box">
+      <div class="anno-title">📐 命座养成曲线 · 怎么算 · 为什么 · 过程 · 结果（金点 = 质变跳点 C2 / C6）</div>
+      <p><span class="anno-k">怎么算</span>每命座效果折算成对「循环 DPS」的增益 %，在 C0 = 100 基准上累乘成累计指数（乘区式 技能 × 增伤 × 暴击，守方乘区归一化为 1）。</p>
+      <p><span class="anno-k">为什么</span>C2 / C6 做质变跳点（付费拐点 + 鲸鱼勋章），其余平滑补，符合 5 段付费哲学。</p>
+      <p><span class="anno-k">过程</span>C1 回势 +15% → 循环约 +5% → <strong>105</strong>；C2 处决放宽 → 均摊约 +12% → <strong>118</strong>；C3 技能 +2 级 → +6% → <strong>125</strong>；C4 回势 ×2 → +7% → <strong>134</strong>；C5 技能 +2 级 → +6% → <strong>142</strong>；C6 奔雷态 → +37% → <strong>195</strong>。</p>
+      <p><span class="anno-k">结果</span>195 ÷ 100 = <strong>满命 +95%</strong>，落 +80~120% 健康区。</p>
+    </div>
+  </div>
+
+  <h3>连点里程碑（玩家实际购买节奏 · 示例口径）</h3>
+  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:16px 0;">
+    <svg viewBox="0 0 560 235" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="连点里程碑：1加2命累计18%，3加4命34%，加5命42%，加6命95%">
+      <line x1="50" y1="20" x2="50" y2="196" stroke="#cbd5e1"/><line x1="50" y1="196" x2="540" y2="196" stroke="#cbd5e1"/>
+      <g font-size="10" fill="#5a6578" text-anchor="end"><text x="46" y="199">0</text><text x="46" y="112">50%</text><text x="46" y="27">100%</text></g>
+      <g><rect x="78" y="166" width="80" height="30" fill="#93b6e8"/><rect x="196" y="139" width="80" height="57" fill="#93b6e8"/><rect x="314" y="125" width="80" height="71" fill="#3b6db0"/><rect x="432" y="36" width="80" height="160" fill="#b45309"/></g>
+      <g font-size="10.5" fill="#1f2937" text-anchor="middle"><text x="118" y="214">1＋2 命连点</text><text x="236" y="214">3＋4 命连点</text><text x="354" y="214">＋5 命</text><text x="472" y="214">＋6 命</text></g>
+      <g font-size="10.5" font-weight="700" fill="#1e40af" text-anchor="middle"><text x="118" y="160">+18%</text><text x="236" y="133">+34%</text><text x="354" y="119">+42%</text><text x="472" y="30" fill="#b45309">+95%</text></g>
+    </svg>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">▲ 每个连点包一个主题：1＋2 ＝ 回势 ＋ 处决松绑（体验包）；3＋4 ＝ 技能等级 ＋ 循环提速；5 ＝ 数值；6 ＝ 奔雷态质变（收官）。包划分按项目商业化定，此处为《星澜纪》示例口径。</div>
+    <div class="anno-box">
+      <div class="anno-title">📐 连点里程碑 · 怎么算 · 为什么 · 过程 · 结果</div>
+      <p><span class="anno-k">怎么算</span>按累计指数表（100 → 118 → 134 → 142 → 195）折算各里程碑相对 C0 的增益。</p>
+      <p><span class="anno-k">为什么</span>玩家实际按「连点包」购买，逐命座柱状图看不出付费节奏；包怎么分由项目商业化定，此处为《星澜纪》示例口径。</p>
+      <p><span class="anno-k">过程</span>C2 118 → +18%；C4 134 → +34%；C5 142 → +42%；C6 195 → +95%。</p>
+      <p><span class="anno-k">结果</span>双峰形态（C2 拐点 ＋ C6 收官）系本例形态而非必须；包间同轴检查见叁章连点表与「伍 · 属性堆叠审计」—— 无跨包同轴爆炸。</p>
     </div>
   </div>
 
@@ -2710,7 +2797,7 @@
     <thead><tr><th>维度</th><th>边际表现（示例）</th><th>设计意图</th></tr></thead>
     <tbody>
       <tr><td>势层 → 斩势威力</td><td>1 / 2 / 3 层 ≈ 1.0× / 1.4× / 1.9×；<strong>4 层一闪 ≈ 3.5× + 处决</strong>（边际跳升）</td><td>4 层质变 → 鼓励「蓄满」博弈</td></tr>
-      <tr><td>凝势 → 移速</td><td>每层 −移速 ≈ 15% / 30% / 50% / 70%，<strong>边际递增的机动惩罚</strong></td><td>平衡「蓄满」风险：越肥越脆</td></tr>
+      <tr><td>凝势 → 移速</td><td>累计 −移速 ≈ 15% / 30% / 50% / 70%（逐层 −15 / −15 / −20 / −20，<strong>后段趋陡的机动惩罚</strong>）</td><td>平衡「蓄满」风险：越肥越脆</td></tr>
       <tr><td>增伤词条</td><td>加法 bucket，自拐边际 ≈ S ÷ (1+面板)；苍岚无自拐 → <strong>不踩稀释</strong></td><td>走暴击赛道规避增伤天花板</td></tr>
       <tr><td>命座</td><td>C0→C6 +95%，C2 / C6 质变跳点（见上图）</td><td>付费哲学：平滑补 + 拐点放量</td></tr>
     </tbody>
@@ -2759,9 +2846,12 @@
       <text x="20" y="30" font-size="11" fill="#5a6578">斩势 / 一闪 倍率（1 势斩势 = 1.0）</text>
       <text x="700" y="30" font-size="11" fill="#5a6578" text-anchor="end">剩余移速 %</text>
     </svg>
-    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">&#9650; 势越高 &#8594; 斩势/一闪倍率越高（蓝柱；<span style="color:#b45309;">4 势一闪 3.5&#215; 质变，金柱</span>），但凝势剩余移速越低（绿虚线 85%&#8594;30%）。这就是<strong>「蓄越满、越强、也越脆」</strong>的核心张力。<br>
-      <strong>怎么算 · 过程</strong>：斩势倍率按势层近线性偏上 —— 1 势 1.0×（基准），每层约 +0.45×，至 3 势 1.9×；4 势改走破势·一闪，跳到 3.5× 且附处决（质变、非线性）。移速惩罚每层递增 −15 / −15 / −20 / −20% → 剩 85 / 70 / 50 / 30%。<br>
-      <strong>结果</strong>：4 势伤害 ≈ 1 势斩势的 3.5 倍（基准为 1 势斩势 = 1.0；换算成 vs 普攻段约 8×，对应 §五「爆发」）、却只剩 30% 移速 —— 收益与风险同时见顶，逼出「再蓄一层 vs 现在放」的决策。</div>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">&#9650; 势越高 &#8594; 斩势/一闪倍率越高（蓝柱；<span style="color:#b45309;">4 势一闪 3.5&#215; 质变，金柱</span>），但凝势剩余移速越低（绿虚线 85%&#8594;30%）。这就是<strong>「蓄越满、越强、也越脆」</strong>的核心张力。</div>
+    <div class="anno-box">
+      <div class="anno-title">📐 势层张力曲线 · 怎么算 · 结果</div>
+      <p><span class="anno-k">怎么算</span>斩势倍率按势层近线性偏上 —— 1 势 1.0×（基准），逐层 +0.4 ／ +0.5×，至 3 势 1.9×；4 势改走破势·一闪，跳到 3.5× 且附处决（质变、非线性）。移速惩罚逐层 −15 / −15 / −20 / −20%（后段趋陡）→ 剩 85 / 70 / 50 / 30%。</p>
+      <p><span class="anno-k">结果</span>4 势伤害 ≈ 1 势斩势的 3.5 倍（基准为 1 势斩势 = 1.0；换算成 vs 普攻段约 8×，对应 §五「爆发」）、却只剩 30% 移速 —— 收益与风险同时见顶，逼出「再蓄一层 vs 现在放」的决策。</p>
+    </div>
   </div>
 
   <h3>§ 五健康自检</h3>
@@ -2772,16 +2862,20 @@
       <tr><td>逐级</td><td>累计严格递增</td><td>100 &lt; 105 &lt; … &lt; 195</td><td>✅</td></tr>
       <tr><td>C0 完整</td><td>必须</td><td>核心循环 C0 即完整</td><td>✅</td></tr>
       <tr><td>爆发</td><td>5~15×</td><td>一闪 ≈ 8× 普攻段</td><td>✅</td></tr>
-      <tr><td>增伤区</td><td>×≤1.5</td><td>≈1.1（靠暴击）</td><td>✅</td></tr>
+      <tr><td>增伤区</td><td>×≤1.5</td><td>≈1.0（零投放，输出走暴击乘区）</td><td>✅</td></tr>
       <tr><td>暴击</td><td>CR:CD 1:2 不溢出</td><td>遵守</td><td>✅</td></tr>
       <tr><td>养成物套装</td><td>4pc ≈ 质变命座量级</td><td>「止水」4pc 条件 +40%</td><td>✅</td></tr>
-      <tr><td>PVP 满命 / 0 命</td><td>≤1.8×</td><td>原始梯度 1.95× 逼近上限；HP/防御不随命座涨，有效战力比 ≈1.6×</td><td>⚠️ 临界</td></tr>
+      <tr><td>PVP 满命 / 0 命</td><td>≤1.8×</td><td>原始梯度 1.95× 已超上限；HP/防御不随命座涨，有效战力比 ≈1.6×</td><td>⚠️ 临界</td></tr>
       <tr><td>场景梯度（群伤 C 单体）</td><td>40~55%</td><td>苍岚是单体角色</td><td>N/A</td></tr>
     </tbody>
   </table>
-  <p style="font-size:12.5px;color:var(--muted);"><strong>PVP 比怎么算</strong>：原始伤害梯度 = 累计指数比 195 ÷ 100 = <strong>1.95×</strong>；但 PVP 战力还含 HP / 防御（不随命座涨），把伤害提升摊进总战力后<strong>有效比 ≈ 1.6×</strong>（示例估算）。1.95× 看着逼近 1.8× 上限、有效 1.6× 又在区内 —— 正因临界，<strong>必须用项目真实 PVP 公式跑，别用简化式拍板</strong>。</p>
+  <div class="anno-box">
+    <div class="anno-title">📐 PVP 满命比 · 怎么算 · 结论</div>
+    <p><span class="anno-k">怎么算</span>原始伤害梯度 = 累计指数比 195 ÷ 100 = <strong>1.95×</strong>；但 PVP 战力还含 HP / 防御（不随命座涨），把伤害提升摊进总战力后<strong>有效比 ≈ 1.6×</strong>（示例估算）。</p>
+    <p><span class="anno-k">结论</span>1.95× 已超 1.8× 上限、有效 1.6× 又在区内 —— 正因临界，<strong>必须用项目真实 PVP 公式跑，别用简化式拍板</strong>。</p>
+  </div>
 
-  <div class="philosophy" style="margin-top:14px;">🔎 <strong>本演示暴露的方法论价值</strong>：gacha + PVP 语境下，§ 五的 PVP 阈值主动拦下一个临界点（满命伤害梯度逼近 1.8× 上限），提示必须用项目<strong>真实 PVP 公式</strong>复核 —— 正是「用真实公式跑、别用简化式」的用例。</div>
+  <div class="philosophy" style="margin-top:14px;">🔎 <strong>本演示暴露的方法论价值</strong>：gacha + PVP 语境下，§ 五的 PVP 阈值主动拦下一个临界点（满命伤害梯度 1.95× 超 1.8× 上限），提示必须用项目<strong>真实 PVP 公式</strong>复核 —— 正是「用真实公式跑、别用简化式」的用例。</div>
   <aside class="note-aside" data-key="note-assets">
     <div class="note-label">📝 评审备注 · 陆<span class="clear-btn" data-clear="note-assets">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
@@ -2793,10 +2887,10 @@
   <div class="philosophy">
     <strong>一句话：静如止水，动如奔雷；蓄得越满，一闪越狠，但也越脆。</strong><br><br>
     苍岚把「蓄力—释放」做成一套<strong>可主动管理的节奏资源（势）</strong>，效果 / 养成 / 数值三层闭环：<br><br>
-    · <strong>效果层</strong> —— 势 / 一闪 / 止水：普攻·闪避·弹反生成势，斩势·破势一闪消耗，凝势减伤但减速；<br>
+    · <strong>效果层</strong> —— 势 / 一闪 / 止水：凝势蓄 · 普攻 · 闪避 · 弹反生成势，斩势·破势一闪消耗，凝势减伤但减速；<br>
     · <strong>养成层</strong> —— 命座 C0–C6 沿付费哲学平滑补 + C2 / C6 质变跳点，养成物套装强化流派；<br>
-    · <strong>数值层</strong> —— 暴击赛道（不碰增伤、避免稀释）+ 势层 / 凝势的递增边际 + 命座 +95% 健康梯度，经 §十 建模验证落在健康区。<br><br>
-    唯一待办：<strong>PVP 满命 / 0 命比临界</strong>（1.95× 原始梯度逼近 1.8× 上限），需用项目真实 PVP 公式复核 —— 这正是方法论「用真实公式跑、别用简化式」的价值所在。
+    · <strong>数值层</strong> —— 暴击赛道（不碰增伤、避免稀释）+ 势层 / 凝势的递增边际 + 命座 +95% 健康梯度，经「陆 · 数值建模验证」落在健康区。<br><br>
+    唯一待办：<strong>PVP 满命 / 0 命比临界</strong>（1.95× 原始梯度超 1.8× 上限），需用项目真实 PVP 公式复核 —— 这正是方法论「用真实公式跑、别用简化式」的价值所在。
   </div>
   <aside class="note-aside" data-key="note-metarules">
     <div class="note-label">📝 评审备注 · 柒<span class="clear-btn" data-clear="note-metarules">清空</span></div>
@@ -2806,11 +2900,11 @@
 
 <!-- Final Quote（点睛收尾，可选；无则删） -->
 <div class="final-quote">
-【一段诗意收尾 —— 把角色弧光 / 核心机制凝练成 2-4 行。示例，删掉换你的。】
+蓄势，是把锋刃藏进呼吸里；四层静水之下，一闪即是惊雷。<br>命座不改她的剑，只让雷落得更密 —— 愿每一次蓄满，都等得起那个破绽。
 </div>
 
 <footer>
-  战斗设计 · 【对象名】 · 【日期 / 作者】
+  示例审阅稿 · 苍岚 · 效果与养成设计（gacha 演示） · act-combat-design
 </footer>
 
 </main>
@@ -4576,7 +4670,7 @@
       { id: 'plot', label: '贰 · 技能附带效果', topLabel: '技能附带效果' },
       { id: 'overview', label: '叁 · 命座解锁效果', topLabel: '命座解锁效果' },
       { id: 'detail', label: '肆 · 养成物套装', topLabel: '养成物套装' },
-      { id: 'bind', label: '伍 · 属性 · 资源 · 循环', topLabel: '属性 · 资源 · 循环' },
+      { id: 'bind', label: '伍 · 属性投放与堆叠审计', topLabel: '属性投放与堆叠审计' },
       { id: 'assets', label: '陆 · 数值建模验证', topLabel: '数值建模验证' },
       { id: 'metarules', label: '柒 · 最终总结', topLabel: '最终总结' }
     ];

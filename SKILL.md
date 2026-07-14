@@ -99,7 +99,7 @@ description: '二次元 / 动作游戏(ACT)战斗设计专家方法论 + 行业�
 
 ### Phase 6：整合产出
 整合成 **markdown 草稿**跟用户确认。**md 草稿确认 OK 后 → 默认自动产出「md 源稿 + 审阅级 HTML」双份**（设计稿给人看的标配，不用再单独要 HTML）。产出分**两个方向（建议分开，别塞一个文档）**：
-- **审阅方向（默认随 md 一起出）**：转审阅级交互 HTML（范式见 [review-html-doc.md](references/review-html-doc.md)）——给策划 / 美术评审"设计好不好"，含资源**概览**。角色稿**分稿 / 完整稿两规格按需选**：用户**明示**按明示，**没明示就问一句**（「分步出还是一份完整稿？」）再动手，别替用户拍板。**完整稿**用 [`templates/blank-character-design-doc.html`](templates/blank-character-design-doc.html)（9 章 + 操作 / 资源 / 数值三类图骨架，样板烬羽）；**分稿 / Boss / 通用**用 [`templates/blank-design-doc.html`](templates/blank-design-doc.html)。命名规范 + 判断逻辑详见 [design-doc-structure.md](references/design-doc-structure.md)。
+- **审阅方向（默认随 md 一起出）**：转审阅级交互 HTML（范式见 [review-html-doc.md](references/review-html-doc.md)）——给策划 / 美术评审"设计好不好"，含资源**概览**。角色稿**分稿 / 完整稿两规格按需选**：用户**明示**按明示，**没明示就问一句**（「分步出还是一份完整稿？」）再动手，别替用户拍板。**完整稿**用 [`templates/blank-character-design-doc.html`](templates/blank-character-design-doc.html)（10 章 + 操作 / 资源 / 数值三类图骨架，样板烬羽）；**分稿 / Boss / 通用**用 [`templates/blank-design-doc.html`](templates/blank-design-doc.html)。命名规范 + 判断逻辑详见 [design-doc-structure.md](references/design-doc-structure.md)。
 - **落地方向**：出生产级资源需求（模板 [`templates/blank-resource-requirements.md`](templates/blank-resource-requirements.md)；要团队 xlsx 用 [resource-xlsx-generation.md](references/resource-xlsx-generation.md) + [`scripts/`](scripts/)）——给美术 / 程序照着做，是逐资产逐帧的**明细**。
 
 **产出默认落 [`output/characters/<单位>/`](output/README.md)（Boss 落 `output/bosses/<单位>/`），每个单位一个文件夹**：**markdown 源稿放 `<单位>/md/`，成品（审阅 HTML / 资源 xlsx）放 `<单位>/` 根**（源稿 vs 成品分开）。仓里自带的 `output/characters/cang-lan/`、`output/bosses/gu-ya/` 就是**示例产出**（可删）。`templates/` 只放空白模板，别把产出写进去。默认路径可在 conventions 里改成你项目自己的文档目录。
@@ -208,7 +208,8 @@ description: '二次元 / 动作游戏(ACT)战斗设计专家方法论 + 行业�
 - [vfx-requirements.md](references/vfx-requirements.md) — 特效需求规范（三段式 / 优先级 / 复用）
 - [dual-arena-boss.md](references/dual-arena-boss.md) — 叙事型 / 双场 Boss 编排范式
 - [review-html-doc.md](references/review-html-doc.md) + [review-html-components.md](references/review-html-components.md) + [review-markup-kit.md](references/review-markup-kit.md) — **审阅方向**:审阅级 HTML 文档范式 + 组件实现 + 评审标记套件（角色完整稿模板 [`templates/blank-character-design-doc.html`](templates/blank-character-design-doc.html)；分稿 / Boss / 通用模板 [`templates/blank-design-doc.html`](templates/blank-design-doc.html)）
-- [effect-progression-design.md](references/effect-progression-design.md) — **效果与养成设计范式**：7 章结构（技能附带 / 命座 / 养成物 / 属性投放 / 数值验证 / 总结）+ 3 类图 + 数值注解四要素（怎么算 / 为什么 / 过程 / 结果）；基于 `blank-design-doc.html` 交互层，范例为苍岚 gacha 演示稿
+- [effect-progression-design.md](references/effect-progression-design.md) — **效果与养成设计范式**：7 章结构（按阅读顺序：循环 / 技能附带 / 命座 / 养成物 / **属性投放与堆叠审计** / 数值验证 / 总结）+ 5 类图（含操作循环对照 / 连点里程碑 / 极限堆叠横条）+ 属性堆叠审计（极限同刻五件套 / 兜底类别·有几条写几条 / 避坑清单）+ 数值注解四要素（怎么算 / 为什么 / 过程 / 结果，anno-box 分行注解框）；基于 `blank-design-doc.html` 交互层，范例为苍岚 gacha 演示稿
+- [operation-loop-diagram.md](references/operation-loop-diagram.md) — **操作循环示意图规范**：按键即节点（键帽五语义色）+ `▶ 开始` 标记 + 冷启 / 热启双入口 + 内圈维持 ＋ 外圈爆发双环 + 排版铁律（网格对齐 / 少折线 / 标签不遮挡 / 美观优先）；C0 与满配对照的出图规则按文档规格分（纯战斗设计分稿只出 C0）
 - [resource-xlsx-generation.md](references/resource-xlsx-generation.md) — **落地方向**:资源需求（通用模板 [`templates/blank-resource-requirements.md`](templates/blank-resource-requirements.md)；要团队 xlsx 再用本文 + [`scripts/`](scripts/)，Windows-only）
 
 **本地积累（可选 · 不进 git）**：
@@ -221,7 +222,7 @@ description: '二次元 / 动作游戏(ACT)战斗设计专家方法论 + 行业�
 - **示例项目约定** → [`example-conventions.md`](conventions/example-conventions.md)（买断制《孤刃行》）+ [`example-conventions-gacha.md`](conventions/example-conventions-gacha.md)（gacha《星澜纪》）
 - **效果 / 养成演示** → [`苍岚-养成与效果.md`](output/characters/cang-lan/md/苍岚-养成与效果.md)（苍岚移植到《星澜纪》：技能附带 / 命座 / 养成物效果 + § 十 数值验证）
 - **示例角色（分稿样板）** → [`output/characters/cang-lan/`](output/characters/cang-lan/)（薙刀女武者「苍岚」，「势」蓄力节奏机制；`苍岚-战斗设计.html` + `苍岚-养成与效果.html` 两份分开）
-- **示例角色（完整稿样板）** → [`output/characters/jin-yu/烬羽-战斗设计及养成效果.html`](output/characters/jin-yu/烬羽-战斗设计及养成效果.html)（延迟引爆型火术者「烬羽」，一份到底 9 章全 + 数值建模 5 图）
+- **示例角色（完整稿样板）** → [`output/characters/jin-yu/烬羽-战斗设计及养成效果.html`](output/characters/jin-yu/烬羽-战斗设计及养成效果.html)（延迟引爆型火术者「烬羽」，一份到底 10 章全 + 数值建模 5 图）
 - **示例 Boss** → [`output/bosses/gu-ya/`](output/bosses/gu-ya/)（独眼浪人「孤鸦」，苍岚宿敌）——同时演示**两个产出方向**：[设计稿](output/bosses/gu-ya/md/孤鸦-Boss设计.md) + [审阅级 HTML](output/bosses/gu-ya/孤鸦-审阅稿.html)（审阅）与[资源需求](output/bosses/gu-ya/md/孤鸦-资源需求.md)（落地）
 
 照着示例的流程，换成你的约定 + 你的蓝本，即可设计你自己的角色 / Boss。

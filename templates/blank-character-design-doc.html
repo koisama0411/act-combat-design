@@ -15,15 +15,15 @@
     壹 · 设计定位与哲学      🟢 通用必有 —— 基本信息表 + 设计哲学 + 核心记忆点 + 主题 + 类似玩法
     贰 · 核心机制            🟢 通用必有 —— 这角色的核心玩法机制(机制按角色填)
     叁 · 招式详解            🟢 通用必有 —— 按你项目招式集逐招(普攻/特殊技/闪避/大招…)
-    肆 · 资源系统(深入)     🟡 按角色 —— 有特殊资源/状态系统的角色拎一章深入;没有则整章删除
-    伍 · 养成 / 命座         🟢 通用必有 —— 养成形式按项目(命座 / 技能树 / 天赋…)
-    陆 · 配队协力            🟡 按项目 —— 三人队/有协同机制才有;单机/买断制整章删除
-    柒 · 数值建模            🟢 通用必有(🔴 硬标准)—— 5 张图骨架 + 三段注解 + 平衡自检表,不许缩水
-    捌 · 资源清单            🟢 通用必有 —— 6 类协作表(动作/特效/音效/UI-HUD/场景演出/Timeline-Prefab)
-    玖 · 设计自检            🟢 通用必有 —— 5 维质量自评 + 元规则命中 + 垃圾箱(废弃方案留档)
+    伍 · 资源系统(深入)     🟡 按角色 —— 有特殊资源/状态系统的角色拎一章深入;没有则整章删除
+    陆 · 养成 / 命座         🟢 通用必有 —— 养成形式按项目(命座 / 技能树 / 天赋…)
+    肆 · 配队协力            🟡 按项目 —— 三人队/有协同机制才有;单机/买断制整章删除
+    捌 · 数值建模            🟢 通用必有(🔴 硬标准)—— 5 张图骨架 + 三段注解 + 平衡自检表,不许缩水
+    玖 · 资源清单            🟢 通用必有 —— 6 类协作表(动作/特效/音效/UI-HUD/场景演出/Timeline-Prefab)
+    拾 · 设计自检            🟢 通用必有 —— 5 维质量自评 + 元规则命中 + 垃圾箱(废弃方案留档)
 
     🟡 标注的章(肆 / 陆)是「按角色 / 按项目」可选项 —— 用不到就整章删除(记得同步 SECTIONS 数组)。
-    🔴「柒 · 数值建模」是硬标准:图表必须配齐(命座养成曲线 / 逐级边际 / 增伤区稀释 /
+    🔴「捌 · 数值建模」是硬标准:图表必须配齐(命座养成曲线 / 逐级边际 / 增伤区稀释 /
        场景伤害梯度 / 机制专属曲线),每图配「怎么算 · 为什么 · 影响」三段注解 + 平衡自检表。
        只写数值表不配图 = 不合格。
 
@@ -44,20 +44,20 @@
        (避免同域多文档共用浏览器存储时串数据;IDB_NAME 同步改更稳妥)
     2. <title> + 封面 .cover 里的标题/定位/meta 网格
     3. 各 <section> 正文:把【方括号占位】+「示例,删掉换你的」骨架换成真实内容
-    4. 「柒 · 数值建模」5 张 SVG 图:把占位坐标 / 折线 / 注解换成你角色的真实建模(勿删图)
-    5. 「捌 · 资源清单」按需补类/补行;footer 署名
+    4. 「捌 · 数值建模」5 张 SVG 图:把占位坐标 / 折线 / 注解换成你角色的真实建模(勿删图)
+    5. 「玖 · 资源清单」按需补类/补行;footer 署名
     6. 删掉用不到的 🟡 可选章(肆 / 陆),并同步「章节导航」SECTIONS 数组(<script> 末尾 initTocs 里)
 
   ── 配套 references(在本仓 references/ 下,深入定制看它们)──────────────
       design-doc-structure.md      设计文档结构约定 + 「角色 · 审阅级 HTML 完整稿范式」(两规格 + 数值建模硬标准)
       review-html-doc.md           范式总览 + 用法
       review-html-components.md    组件实现 + JS 致命陷阱(导出正则/IDB 时序等)
-      numbers-and-progression.md   数值与养成公式(填「柒 · 数值建模」靠它)
+      numbers-and-progression.md   数值与养成公式(填「捌 · 数值建模」靠它)
       effect-progression-design.md 效果与养成设计范式(分稿里的养成/效果稿靠它)
       moveset-design.md            招式集设计法(填「叁 · 招式详解」靠它)
-      team-comp-principles.md      配队设计方法论(填「陆 · 配队协力」靠它)
-      design-aesthetics.md         5 维质量标尺(§ 一)(填「玖 · 设计自检」靠它)
-      meta-rules.md                元规则清单(填「玖 · 设计自检」靠它)
+      team-comp-principles.md      配队设计方法论(填「肆 · 配队协力」靠它)
+      design-aesthetics.md         5 维质量标尺(§ 一)(填「拾 · 设计自检」靠它)
+      meta-rules.md                元规则清单(填「拾 · 设计自检」靠它)
   ============================================================================
 -->
 <html lang="zh-CN"><head>
@@ -625,7 +625,7 @@
     line-height: 1.7;
   }
 
-  /* ===== 数值建模图表注解框(柒 · 数值建模)===== */
+  /* ===== 数值建模图表注解框(捌 · 数值建模)===== */
   .anno-box {
     background: #fffdf8;
     border: 1px solid #e6d9b8;
@@ -2533,15 +2533,15 @@
     <div><span class="k">使用武器</span><span class="v">&lt;近战 / 远程 / 形态切换&gt;</span></div>
     <div><span class="k">定位</span><span class="v">&lt;输出 / 击破 / 增益 / 副C…按项目&gt;</span></div>
     <div><span class="k">上手难度</span><span class="v">&lt;★☆☆☆☆ ~ ★★★★★&gt;</span></div>
-    <div><span class="k">资源策略</span><span class="v">&lt;复用为主 / 全新增；详见「捌 · 资源清单」&gt;</span></div>
+    <div><span class="k">资源策略</span><span class="v">&lt;复用为主 / 全新增；详见「玖 · 资源清单」&gt;</span></div>
   </div>
 </div>
 
 <!-- 空白模板使用说明（产出时删掉本块） -->
 <div style="background: linear-gradient(135deg, #fef6e7, #fffdf8); border: 1px dashed var(--gold); border-radius: 8px; padding: 14px 20px; margin: 0 0 28px; font-size: 13.5px; line-height: 1.8; color: var(--ink);">
   📄 <strong>这是「玩家角色完整稿」空白模板</strong> —— 把每章【方括号占位】/「&lt;尖括号占位&gt;」换成你角色的真实内容,即产出一份审阅级角色设计稿。<br>
-  🟡 章标题带「按角色 / 按项目 · 可选」标注的章(<strong>肆 · 资源系统</strong> / <strong>陆 · 配队协力</strong>)按需<strong>保留或整章删除</strong> —— 删了记得同步页尾 <code>SECTIONS</code> 数组。<br>
-  🔴 <strong>柒 · 数值建模</strong> 是必填硬章:5 张图必须配齐 + 每图三段注解 + 平衡自检表,不许只写表不配图。<br>
+  🟡 章标题带「按角色 / 按项目 · 可选」标注的章(<strong>伍 · 资源系统</strong> / <strong>肆 · 配队协力</strong>)按需<strong>保留或整章删除</strong> —— 删了记得同步页尾 <code>SECTIONS</code> 数组。<br>
+  🔴 <strong>捌 · 数值建模</strong> 是必填硬章:5 张图必须配齐 + 每图三段注解 + 平衡自检表,不许只写表不配图。<br>
   <span style="color: var(--muted);">填完后删除本说明块即可。交互层(协作 / 导出 / 资源表 / 目录 / 图表放大)开箱即用,勿改。</span>
 </div>
 
@@ -2801,12 +2801,40 @@
 </section>
 
 <!-- ============================================================
-     肆 · 核心机制 / 资源系统(深入)   🟡 按角色 · 可选
+     肆 · 配队协力   🟡 按项目 · 可选
+     <三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除；按项目 conventions>
+     删整章时记得同步页尾 SECTIONS 数组(去掉 team 一行)。
+     ============================================================ -->
+<section id="team">
+  <h2>肆 · 配队协力 <span style="color: #b85838; font-size: 14px;">🟡 按项目 · 可选 —— &lt;三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除&gt;</span></h2>
+  <p style="font-size: 14px; color: var(--muted);">只有当你项目有<strong>组队 / 协同机制</strong>(如三人队、协力技、换人连携、上场增益)时才填本章,按项目 conventions 的配队体系展开。单机 / 买断制 / 无组队的项目删除整章。</p>
+
+  <h3>推荐配队</h3>
+  <table>
+    <thead><tr><th>配队组合</th><th>协同逻辑</th><th>收益</th></tr></thead>
+    <tbody>
+      <tr><td>&lt;角色 A + 角色 B + …&gt;</td><td>&lt;为什么这套搭：谁开增益 / 谁吃增益 / 节奏怎么咬合&gt;</td><td>&lt;1+1&gt;2 在哪&gt;</td></tr>
+    </tbody>
+  </table>
+
+  <h3>协力 / 协同机制</h3>
+  <ul>
+    <li>&lt;这角色给队伍带来什么(开增益 / 拉条 / 破韧 / 换人窗口…),以及自己吃队友什么&gt;</li>
+  </ul>
+
+  <aside class="note-aside" data-key="note-team">
+    <div class="note-label">📝 评审备注 · 肆<span class="clear-btn" data-clear="note-team">清空</span></div>
+    <div class="note-content" contenteditable="true"></div>
+  </aside>
+</section>
+
+<!-- ============================================================
+     伍 · 核心机制 / 资源系统(深入)   🟡 按角色 · 可选
      <有特殊资源 / 状态系统的角色在此拎一章深入；没有则整章删除>
      删整章时记得同步页尾 SECTIONS 数组(去掉 resource-system 一行)。
      ============================================================ -->
 <section id="resource-system">
-  <h2>肆 · 资源系统（深入） <span style="color: #b85838; font-size: 14px;">🟡 按角色 · 可选 —— &lt;有特殊资源 / 状态系统的角色在此拎一章深入；没有则整章删除&gt;</span></h2>
+  <h2>伍 · 资源系统（深入） <span style="color: #b85838; font-size: 14px;">🟡 按角色 · 可选 —— &lt;有特殊资源 / 状态系统的角色在此拎一章深入；没有则整章删除&gt;</span></h2>
   <p style="font-size: 14px; color: var(--muted);">只有当角色有<strong>独特的资源条 / 状态层 / 形态系统</strong>(如能量槽、势层、印记、双形态切换)、贰章一句话讲不透时,才单拎本章深入。普通角色删除整章。</p>
 
   <h3>资源 / 状态规则</h3>
@@ -2866,18 +2894,18 @@
   </figure>
 
   <aside class="note-aside" data-key="note-resource-system">
-    <div class="note-label">📝 评审备注 · 肆<span class="clear-btn" data-clear="note-resource-system">清空</span></div>
+    <div class="note-label">📝 评审备注 · 伍<span class="clear-btn" data-clear="note-resource-system">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     伍 · 养成 / 命座   🟢 通用必有
+     陆 · 养成 / 命座   🟢 通用必有
      养成形式按项目(命座 / 技能树 / 天赋…由 conventions 定义)
      ============================================================ -->
 <section id="progression">
-  <h2>伍 · 养成 / 命座</h2>
-  <p style="font-size: 14px; color: var(--muted);">养成形式<strong>按你项目</strong>(命座 / 星魂 / 技能树 / 天赋 / 突破…由 conventions 定义)。本章列每级养成解锁什么、强化方向是「自身 / 全队 / 机制扩展」中的哪类。<strong>数值健康度(梯度是否在健康区)放下一章「柒 · 数值建模」验证。</strong></p>
+  <h2>陆 · 养成 / 命座</h2>
+  <p style="font-size: 14px; color: var(--muted);">养成形式<strong>按你项目</strong>(命座 / 星魂 / 技能树 / 天赋 / 突破…由 conventions 定义)。本章列每级养成解锁什么、强化方向是「自身 / 全队 / 机制扩展」中的哪类。命座制项目在养成表后配「连点节奏表」（连点包 / 主题 / 累计增益 / 同轴检查）——包怎么分由<strong>项目商业化</strong>定，标注示例口径。<strong>数值健康度(梯度是否在健康区)放下一章「捌 · 数值建模」验证。</strong></p>
 
   <h3>养成梯度（按项目养成形式逐级填）</h3>
   <table>
@@ -2896,41 +2924,27 @@
   </ul>
 
   <aside class="note-aside" data-key="note-progression">
-    <div class="note-label">📝 评审备注 · 伍<span class="clear-btn" data-clear="note-progression">清空</span></div>
+    <div class="note-label">📝 评审备注 · 陆<span class="clear-btn" data-clear="note-progression">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
+
 <!-- ============================================================
-     陆 · 配队协力   🟡 按项目 · 可选
-     <三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除；按项目 conventions>
-     删整章时记得同步页尾 SECTIONS 数组(去掉 team 一行)。
+     柒 · 属性投放与堆叠审计   🟢 通用必有
+     <五件套：投放表 → 来源构成横条图 → 📐 怎么算 / 为什么 / 结果 → 极限同刻判定表 → 兜底机制 + 整体判定醒目条(.philosophy)；写法见 references/effect-progression-design.md § 三>
      ============================================================ -->
-<section id="team">
-  <h2>陆 · 配队协力 <span style="color: #b85838; font-size: 14px;">🟡 按项目 · 可选 —— &lt;三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除&gt;</span></h2>
-  <p style="font-size: 14px; color: var(--muted);">只有当你项目有<strong>组队 / 协同机制</strong>(如三人队、协力技、换人连携、上场增益)时才填本章,按项目 conventions 的配队体系展开。单机 / 买断制 / 无组队的项目删除整章。</p>
-
-  <h3>推荐配队</h3>
-  <table>
-    <thead><tr><th>配队组合</th><th>协同逻辑</th><th>收益</th></tr></thead>
-    <tbody>
-      <tr><td>&lt;角色 A + 角色 B + …&gt;</td><td>&lt;为什么这套搭：谁开增益 / 谁吃增益 / 节奏怎么咬合&gt;</td><td>&lt;1+1&gt;2 在哪&gt;</td></tr>
-    </tbody>
-  </table>
-
-  <h3>协力 / 协同机制</h3>
-  <ul>
-    <li>&lt;这角色给队伍带来什么(开增益 / 拉条 / 破韧 / 换人窗口…),以及自己吃队友什么&gt;</li>
-  </ul>
-
-  <aside class="note-aside" data-key="note-team">
-    <div class="note-label">📝 评审备注 · 陆<span class="clear-btn" data-clear="note-team">清空</span></div>
+<section id="stacking-audit">
+  <h2>柒 · 属性投放与堆叠审计</h2>
+  <p style="font-size: 14px; color: var(--muted);">〈五件套，顺序固定：① 投放表（谁吃到（仅自己 / 敌人身上 / 配队）× 属性 × 来源与量）→ ② 极限堆叠 · 来源构成横条图（分段按来源着色，条尾标极限合计、窗口型注明）→ ③ 📐 三问注解框（anno-box 分行式：标题行 ＋ 每问一行，样式同捌章注解框）→ ④ 极限同刻判定表（逐线极限构成算式 ＋ 判定）→ ⑤ 兜底机制清单 ＋ 整体判定（用 <code>.philosophy</code> 醒目条收尾，不许淹在小字里）。兜底从角色真实机制提取，<strong>有几条写几条</strong>（别硬凑「四道」），设计里确实没有就不硬编。写法见 <code>effect-progression-design.md § 三</code>，样板见烬羽稿柒章 ／ 苍岚养成稿伍章。〉</p>
+  <aside class="note-aside" data-key="note-stacking-audit">
+    <div class="note-label">📝 评审备注 · 柒<span class="clear-btn" data-clear="note-stacking-audit">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     柒 · 数值建模   🟢 通用必有 · 🔴 硬标准章
+     捌 · 数值建模   🟢 通用必有 · 🔴 硬标准章
      ------------------------------------------------------------
      🔴 本章必填,图表必须配齐,不许缩水:
        5 张 SVG 图 —— ① 命座养成曲线 ② 逐级边际 ③ 增伤区稀释 ④ 场景伤害梯度 ⑤ 机制专属曲线
@@ -2941,7 +2955,7 @@
               绝对伤害需代入项目真实面板复算。详见 references/numbers-and-progression.md。
      ============================================================ -->
 <section id="numbers">
-  <h2>柒 · 数值建模 <span style="color: #c0392b; font-size: 14px;">🔴 必填硬章 · 图表必须配齐</span></h2>
+  <h2>捌 · 数值建模 <span style="color: #c0392b; font-size: 14px;">🔴 必填硬章 · 图表必须配齐</span></h2>
   <p style="font-size: 14px; color: var(--muted);">用你项目的<strong>乘区式</strong>(技能 × 增伤 × 暴击,守方乘区归一化为 1)跑养成全程并看几处边际。<strong>本章数值为相对指数 / 倍率</strong>(已归一化),绝对伤害需代入项目真实面板复算。<strong style="color:#c0392b;">5 张图缺一不可,每图必须配「怎么算 · 为什么 · 影响」三段注解 + 平衡自检表。</strong></p>
 
   <!-- ① 命座养成曲线 -->
@@ -3113,20 +3127,20 @@
   <p style="font-size:12.5px;color:var(--muted);">📌 阈值仅为示例口径,<strong>按你项目 / 角色定位 / 品类(买断 vs gacha)取用</strong>;PVP 类临界点务必用<strong>项目真实公式</strong>复核,别用简化式拍板。详见 references/numbers-and-progression.md。</p>
 
   <aside class="note-aside" data-key="note-numbers">
-    <div class="note-label">📝 评审备注 · 柒<span class="clear-btn" data-clear="note-numbers">清空</span></div>
+    <div class="note-label">📝 评审备注 · 捌<span class="clear-btn" data-clear="note-numbers">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     捌 · 资源清单(协作核心区)   🟢 通用必有
+     玖 · 资源清单(协作核心区)   🟢 通用必有
      6 大类:动作 / 特效 / 音效 / UI·HUD / 场景·演出 / Timeline·Prefab。
      · 「📚 参考」「📎 产出/协作」两列 + 「操作」列由 JS 自动注入,HTML 里只写数据列即可。
      · 每张表自动带「+ 新增资源」按钮 + 行划除 + 动态行数统计。
      · h4 标题含「复用」二字 → JS 自动加沙青降权视觉。
      ============================================================ -->
 <section id="assets">
-  <h2>捌 · 资源清单</h2>
+  <h2>玖 · 资源清单</h2>
 
   <!-- 重要 banner:以美术需求文档为主(按需保留/删除) -->
   <div style="background: linear-gradient(to right, #eaf2fb, #f0f6fc); border-left: 5px solid #c25030; border-radius: 6px; padding: 16px 20px; margin: 8px 0 24px; font-size: 14.5px;">
@@ -3213,17 +3227,17 @@
   </table>
 
   <aside class="note-aside" data-key="note-assets">
-    <div class="note-label">📝 评审备注 · 捌<span class="clear-btn" data-clear="note-assets">清空</span></div>
+    <div class="note-label">📝 评审备注 · 玖<span class="clear-btn" data-clear="note-assets">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     玖 · 设计自检   🟢 通用必有
+     拾 · 设计自检   🟢 通用必有
      5 维质量自评(见 design-aesthetics.md § 一) + 元规则命中(见 meta-rules.md) + 垃圾箱(废弃方案留档)
      ============================================================ -->
 <section id="selfcheck">
-  <h2>玖 · 设计自检</h2>
+  <h2>拾 · 设计自检</h2>
 
   <h3>5 维质量自评</h3>
   <p style="font-size: 13px; color: var(--muted);">按 references/design-aesthetics.md § 一 的 5 维质量标尺自评(每维 1-5 分 + 一句话依据)。</p>
@@ -3233,7 +3247,7 @@
       <tr><td class="phase">辨识度</td><td>&lt;★&gt;</td><td>&lt;这角色一眼能跟谁区分开&gt;</td></tr>
       <tr><td class="phase">操作深度</td><td>&lt;★&gt;</td><td>&lt;新手能上手 / 高手有发挥空间&gt;</td></tr>
       <tr><td class="phase">爽点密度</td><td>&lt;★&gt;</td><td>&lt;正反馈节奏是否足够&gt;</td></tr>
-      <tr><td class="phase">数值健康</td><td>&lt;★&gt;</td><td>&lt;引用「柒 · 数值建模」自检结论&gt;</td></tr>
+      <tr><td class="phase">数值健康</td><td>&lt;★&gt;</td><td>&lt;引用「捌 · 数值建模」自检结论&gt;</td></tr>
       <tr><td class="phase">落地成本</td><td>&lt;★&gt;</td><td>&lt;新增资源量 / 程序复杂度是否可控&gt;</td></tr>
     </tbody>
   </table>
@@ -3257,7 +3271,7 @@
   </table>
 
   <aside class="note-aside" data-key="note-selfcheck">
-    <div class="note-label">📝 评审备注 · 玖<span class="clear-btn" data-clear="note-selfcheck">清空</span></div>
+    <div class="note-label">📝 评审备注 · 拾<span class="clear-btn" data-clear="note-selfcheck">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
@@ -5038,12 +5052,13 @@
       { id: 'positioning',     label: '壹 · 设计定位与哲学',     topLabel: '设计定位与哲学' },
       { id: 'mechanics',       label: '贰 · 核心机制',           topLabel: '核心机制' },
       { id: 'moveset',         label: '叁 · 招式详解',           topLabel: '招式详解' },
-      { id: 'resource-system', label: '肆 · 资源系统 🟡',        topLabel: '资源系统（可选）' },
-      { id: 'progression',     label: '伍 · 养成 / 命座',        topLabel: '养成 / 命座' },
-      { id: 'team',            label: '陆 · 配队协力 🟡',        topLabel: '配队协力（可选）' },
-      { id: 'numbers',         label: '柒 · 数值建模 🔴',        topLabel: '数值建模' },
-      { id: 'assets',          label: '捌 · 资源清单',           topLabel: '资源清单' },
-      { id: 'selfcheck',       label: '玖 · 设计自检',           topLabel: '设计自检' }
+      { id: 'team',            label: '肆 · 配队协力 🟡',        topLabel: '配队协力（可选）' },
+      { id: 'resource-system', label: '伍 · 资源系统 🟡',        topLabel: '资源系统（可选）' },
+      { id: 'progression',     label: '陆 · 养成 / 命座',        topLabel: '养成 / 命座' },
+      { id: 'stacking-audit',  label: '柒 · 属性投放与堆叠审计', topLabel: '属性投放与堆叠审计' },
+      { id: 'numbers',         label: '捌 · 数值建模 🔴',        topLabel: '数值建模' },
+      { id: 'assets',          label: '玖 · 资源清单',           topLabel: '资源清单' },
+      { id: 'selfcheck',       label: '拾 · 设计自检',           topLabel: '设计自检' }
     ];
 
     function cleanH3(h3) {

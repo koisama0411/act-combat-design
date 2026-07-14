@@ -7,14 +7,14 @@
   ⚠️ 这是 act-combat-design 自带的【完整稿】示例产出 —— 虚构原创角色「烬羽」,
      与任何已有 IP / 现实项目均无关。挂在虚构 gacha 项目《星澜纪》约定下
      (conventions/example-conventions-gacha.md),演示「一份到底的完整稿」长什么样:
-     9 章全(定位哲学 / 核心机制 / 招式 / 资源系统 / 养成命座 / 配队 / 数值建模 / 资源清单 / 设计自检)
+     10 章全(定位哲学 / 核心机制 / 招式 / 配队协力 / 资源系统 / 养成命座 / 属性投放与堆叠审计 / 数值建模 / 资源清单 / 设计自检)
      + 数值建模 5 图 + 评审/划除/导出回传/图表 lightbox 交互层。
      明显比分稿(苍岚:战斗设计稿 + 效果养成稿两份分开,见 output/characters/cang-lan/)更全。
   源稿(markdown)→ 同目录 md/烬羽-战斗设计及养成效果.md。
 
-  ── 9 章结构 ────────────────────────────────────────────────────────────
-    壹 设计定位与哲学 · 贰 核心机制 · 叁 招式详解 · 肆 资源系统(深入) ·
-    伍 养成/命座 · 陆 配队协力 · 柒 数值建模(🔴 5 图硬标准) · 捌 资源清单 · 玖 设计自检
+  ── 10 章结构 ───────────────────────────────────────────────────────────
+    壹 设计定位与哲学 · 贰 核心机制 · 叁 招式详解 · 肆 配队协力 · 伍 资源系统(深入) ·
+    陆 养成/命座 · 柒 属性投放与堆叠审计 · 捌 数值建模(🔴 5 图硬标准) · 玖 资源清单 · 拾 设计自检
   ── 交互层(逐字节保留自空白模板,勿改)─────────────────────────────────
     · 📤 导出修改版(打包评审/划除/新增/编辑回传) · 评审备注 · 改动历史 ·
       资源清单富媒体单元格 · 浮动两级目录 · 数值图表点击放大 lightbox · ♻️ 重置本地
@@ -585,7 +585,7 @@
     line-height: 1.7;
   }
 
-  /* ===== 数值建模图表注解框(柒 · 数值建模)===== */
+  /* ===== 数值建模图表注解框(捌 · 数值建模)===== */
   .anno-box {
     background: #fffdf8;
     border: 1px solid #e6d9b8;
@@ -2492,14 +2492,14 @@
     <div><span class="k">分类轴</span><span class="v">火 · 法器（引魂灯） · 主 C · SSR</span></div>
     <div><span class="k">使用武器</span><span class="v">法器 · 引魂灯（远程播印记 + 延迟引爆）</span></div>
     <div><span class="k">定位</span><span class="v">主 C · 输出核心（满层连环引爆收割）</span></div>
-    <div><span class="k">上手难度</span><span class="v">★★（中） —— 铺印分布 + 炉火节流双层决策</span></div>
-    <div><span class="k">资源策略</span><span class="v">余烬印记（敌方 DoT 层） + 炉火 + 余烬窗 三系统互锁；详见「肆 · 资源系统」</span></div>
+    <div><span class="k">上手难度</span><span class="v">★★（中） —— 上手两层（铺印分布 ＋ 炉火节流），精通四层（＋ 余烬窗续命 ＋ 连环时机）</span></div>
+    <div><span class="k">资源策略</span><span class="v">余烬印记（敌方 DoT 层） + 炉火 + 余烬窗 三系统互锁；详见「伍 · 资源系统」</span></div>
   </div>
 </div>
 
 <!-- 完整稿示例说明（这是仓库自带的示例产出，非空白模板） -->
 <div style="background: linear-gradient(135deg, #fef6e7, #fffdf8); border: 1px dashed var(--gold); border-radius: 8px; padding: 14px 20px; margin: 0 0 28px; font-size: 13.5px; line-height: 1.8; color: var(--ink);">
-  🧪 <strong>这是 act-combat-design 自带的「完整稿」示例产出</strong>（虚构原创角色「烬羽」，<strong>与任何已有 IP / 现实项目均无关</strong>）—— 演示一份<strong>一站式完整稿</strong>长什么样：9 章全（含数值建模 5 图）+ 评审 / 导出交互层，<strong>明显比分稿（苍岚：战斗设计稿 + 效果养成稿两份分开）更全</strong>。<br>
+  🧪 <strong>这是 act-combat-design 自带的「完整稿」示例产出</strong>（虚构原创角色「烬羽」，<strong>与任何已有 IP / 现实项目均无关</strong>）—— 演示一份<strong>一站式完整稿</strong>长什么样：10 章全（含数值建模 5 图）+ 评审 / 导出交互层，<strong>明显比分稿（苍岚：战斗设计稿 + 效果养成稿两份分开）更全</strong>。<br>
   烬羽挂在<strong>虚构 gacha 项目《星澜纪》</strong>约定下（三人队 / 命座 C0–C6 / 五行元素 / 乘区式数值 / 红黄光预警 / 切人联动技），严格按该约定设计。源稿（markdown）见同目录 <code>md/烬羽-战斗设计及养成效果.md</code>。<br>
   <span style="color: var(--muted);">不需要可整个删除；交互层（协作 / 导出 / 资源表 / 目录 / 图表放大）开箱即用，勿改。</span>
 </div>
@@ -2650,7 +2650,7 @@
      ============================================================ -->
 <section id="mechanics">
   <h2>贰 · 核心机制</h2>
-  <p style="font-size: 14px; color: var(--muted);">烬羽有两套互锁的系统：<strong>敌方身上的「余烬印记」</strong>（伤害怎么发生）+ <strong>己方的「炉火 / 余烬窗」</strong>（节奏怎么管理）。本章给机制全貌，精确数值在「肆 · 资源系统」深入；逐招表现放「叁 · 招式详解」。</p>
+  <p style="font-size: 14px; color: var(--muted);">烬羽有两套互锁的系统：<strong>敌方身上的「余烬印记」</strong>（伤害怎么发生）+ <strong>己方的「炉火 / 余烬窗」</strong>（节奏怎么管理）。本章给机制全貌，精确数值在「伍 · 资源系统」深入；逐招表现放「叁 · 招式详解」。</p>
 
   <h3>机制概览</h3>
   <div class="stars">
@@ -2658,7 +2658,7 @@
       <div class="num">★ 机制 1 · 余烬印记</div>
       <div class="name">敌方 DoT 层 —— 满 8 层自燃引爆</div>
       <div class="desc">
-        <p><span class="dl">是什么</span>普攻 / 短长按引燃 / 联动 / 大招命中敌人时叠「余烬印记」（每层一道灼烧 DoT，多层叠加）。单个敌人叠到 <strong>8 层</strong>（C3 后 10）即 <strong>自动引爆</strong> —— 命中即炸，不需手动按键 / 不需松开长按。引爆 = 按层数结算的火爆 AOE + 开 / 刷新余烬窗。</p>
+        <p><span class="dl">是什么</span>普攻 / 短长按引燃 / 联动 / 大招命中敌人时叠「余烬印记」（每层一道灼烧 DoT，多层叠加）。单个敌人叠到 <strong>8 层</strong>（C3 后 10）即 <strong>自动引爆</strong> —— 命中即炸，不需手动按键 / 不需松开长按。引爆 = 按「引爆时层数 ＋ 当刻增益」结算（dynamic）的火爆 AOE（伤害与判定范围随层数放大）+ 开 / 刷新余烬窗。</p>
         <p><span class="dl">玩法</span>玩家管「铺得多、铺得匀」，系统管「炸」。铺得越广，自燃来得越密、连环炸得越烈。</p>
       </div>
     </div>
@@ -2698,70 +2698,16 @@
                         │ 普攻攒火↑/伤害↑/形态↑
                         └──▶ 更快铺满 → 下一次自燃(回到顶部)</pre>
 
-  <h3>操作循环示意图</h3>
-  <p style="font-size: 14px; color: var(--muted);">玩家的唯一操作目标是<em>把敌人余烬印记铺满</em> —— 满 8 层即自燃、自动开窗，没有「松手引爆 / 手动读条」这类别扭操作。循环由<strong>普攻铺底</strong>（无 CD · 占操作时间约 70%）滚动，特殊技「引燃」/ 大招 / 联动是接入循环的节点。下图为操作全景：</p>
-  <figure>
-  <svg viewBox="0 0 880 588" width="100%" style="max-width:840px;display:block;margin:0 auto;" font-family="var(--font-serif), serif" role="img" aria-label="烬羽操作循环示意图：核心循环为普攻铺余烬印记攒炉火、满层自动引爆、进余烬窗强化普攻三步成环；特殊技引燃短按铺长按催加速引爆；穿插招与节点包括切人联动引魂入场、终结技焚天万烬全场连环引爆、弹反、空攻；底注被动延迟引爆铺印满层自燃">
-    <defs><marker id="jy-op-fa" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#e8833a"/></marker></defs>
-    <style>
-      .jy-core{fill:#e8833a;fill-opacity:0.07;stroke:#e8833a;stroke-width:1.8;}
-      .jy-op{fill:none;stroke:#94a3b8;stroke-width:1.4;}
-      .jy-t{fill:var(--ink);} .jy-s{fill:var(--muted);} .jy-lf{fill:#e8833a;}
-      .jy-fl{stroke:#e8833a;fill:none;}
-    </style>
-    <text x="440" y="28" text-anchor="middle" class="jy-t" font-size="16" font-weight="600">操作全景 · 核心循环 + 穿插招 + 节点</text>
-    <text x="24" y="76" class="jy-lf" font-size="11" font-weight="600">① 核心循环</text>
-    <text x="24" y="286" class="jy-lf" font-size="11" font-weight="600">② 穿插招</text>
-    <text x="24" y="410" class="jy-lf" font-size="11" font-weight="600">③ 节点 / 配队</text>
-    <path class="jy-fl" d="M700,92 Q445,40 190,92" stroke-width="2.2" marker-end="url(#jy-op-fa)"/>
-    <text x="445" y="48" text-anchor="middle" class="jy-lf" font-size="10.5" font-weight="600">余烬窗 → 强化 · 提速普攻</text>
-    <rect class="jy-core" x="100" y="92" width="180" height="62" rx="10"/>
-    <text x="190" y="118" text-anchor="middle" class="jy-t" font-size="12.5" font-weight="600">① 普攻</text>
-    <text x="190" y="138" text-anchor="middle" class="jy-s" font-size="9">铺余烬印记 · 攒炉火</text>
-    <rect class="jy-core" x="350" y="92" width="180" height="62" rx="10"/>
-    <text x="440" y="118" text-anchor="middle" class="jy-t" font-size="12.5" font-weight="600">② 满层自动引爆</text>
-    <text x="440" y="138" text-anchor="middle" class="jy-s" font-size="9">叠满 8 层即炸（自动）</text>
-    <rect class="jy-core" x="600" y="92" width="180" height="62" rx="10"/>
-    <text x="690" y="118" text-anchor="middle" class="jy-t" font-size="12.5" font-weight="600">③ 余烬窗</text>
-    <text x="690" y="138" text-anchor="middle" class="jy-s" font-size="9">普攻强化态</text>
-    <line class="jy-fl" x1="280" y1="123" x2="350" y2="123" stroke-width="2.3" marker-end="url(#jy-op-fa)"/>
-    <text x="315" y="114" text-anchor="middle" class="jy-lf" font-size="9">印记满</text>
-    <line class="jy-fl" x1="530" y1="123" x2="600" y2="123" stroke-width="2.3" marker-end="url(#jy-op-fa)"/>
-    <text x="565" y="114" text-anchor="middle" class="jy-lf" font-size="9">开窗</text>
-    <rect class="jy-op" x="350" y="186" width="180" height="58" rx="10"/>
-    <text x="440" y="209" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">特殊技 · 引燃</text>
-    <text x="440" y="227" text-anchor="middle" class="jy-s" font-size="8.8">短按铺 / 长按催（耗炉火）</text>
-    <line class="jy-fl" x1="440" y1="186" x2="440" y2="156" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#jy-op-fa)"/>
-    <text x="500" y="174" class="jy-lf" font-size="9">加速引爆</text>
-    <rect class="jy-op" x="100" y="300" width="230" height="64" rx="10"/>
-    <text x="215" y="324" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">闪避反击</text>
-    <text x="215" y="342" text-anchor="middle" class="jy-s" font-size="8.8">极限闪避 → 反扑：浮空 + 铺印记</text>
-    <text x="215" y="356" text-anchor="middle" class="jy-lf" font-size="8.8">⇒ 接【铺印记 + 回炉火】</text>
-    <rect class="jy-op" x="350" y="300" width="240" height="64" rx="10"/>
-    <text x="470" y="324" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">弹反 · 地 / 空</text>
-    <text x="470" y="342" text-anchor="middle" class="jy-s" font-size="8.8">黄光格挡 → 对撞反击</text>
-    <text x="470" y="356" text-anchor="middle" class="jy-lf" font-size="8.8">⇒ 接【反击 + 铺印记】</text>
-    <rect class="jy-op" x="610" y="300" width="220" height="64" rx="10"/>
-    <text x="720" y="324" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">空中攻击</text>
-    <text x="720" y="342" text-anchor="middle" class="jy-s" font-size="8.8">空中下灌火柱 + 落地火场</text>
-    <text x="720" y="356" text-anchor="middle" class="jy-lf" font-size="8.8">⇒ 接【铺印记】</text>
-    <rect class="jy-op" x="100" y="424" width="230" height="66" rx="10"/>
-    <text x="215" y="448" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">切人联动 · 引魂入场</text>
-    <text x="215" y="466" text-anchor="middle" class="jy-s" font-size="8.6">入场：铺场 + 接管</text>
-    <text x="215" y="480" text-anchor="middle" class="jy-s" font-size="8.6">注入一片印记 + 大片火场 + 回协力能量</text>
-    <rect class="jy-op" x="350" y="424" width="240" height="66" rx="10"/>
-    <text x="470" y="448" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">终结技 · 焚天·万烬</text>
-    <text x="470" y="466" text-anchor="middle" class="jy-s" font-size="8.6">能量满 → 全场印记单次连环大引爆</text>
-    <text x="470" y="480" text-anchor="middle" class="jy-s" font-size="8.6">+ 拉满炉火 + 长余烬窗</text>
-    <rect class="jy-op" x="610" y="424" width="220" height="66" rx="10"/>
-    <text x="720" y="448" text-anchor="middle" class="jy-t" font-size="12" font-weight="600">空攻 / 节奏招</text>
-    <text x="720" y="466" text-anchor="middle" class="jy-s" font-size="8.6">补铺印记 / 重置位移</text>
-    <text x="720" y="480" text-anchor="middle" class="jy-s" font-size="8.6">维持「铺得广」的连环密度</text>
-    <text x="440" y="528" text-anchor="middle" class="jy-s" font-size="9.5">主循环：普攻铺印 → 满层自动引爆 → 余烬窗强化普攻；穿插招提供规避 / 防御 / 补铺 / 回能 / 配队</text>
-    <text x="440" y="546" text-anchor="middle" class="jy-s" font-size="9.5">底注被动：延迟引爆（铺印记 → 满 8 层自燃）· 铺得越广，连环炸得越烈</text>
-  </svg>
-  <figcaption>图 1 · 操作循环示意图：核心循环（普攻 → 满层自动引爆 → 余烬窗）+ 穿插招 + 节点配队</figcaption>
-  </figure>
+  <h3>操作循环示意图（C0 ／ 满配对照）</h3>
+<p style="font-size: 14px; color: var(--muted);">玩家的唯一操作目标是<em>把敌人余烬印记铺满</em> —— 满 8 层即自燃、自动开窗，没有「松手引爆 / 手动读条」这类别扭操作。烬羽的循环形状是「<strong>自动自燃环 ＋ 按键加速器</strong>」：右侧的环自己转（普攻铺印 → 满层自炸 → 开窗），左列按键只是往环里注入加速 —— 这也是她和「攒弹 / 蓄力释放」型角色在操作拓扑上的本质区别（规范见 <code>operation-loop-diagram.md</code>）。满配对照展示「养成买到的操作变化」。</p>
+<figure>
+<svg viewBox="0 0 760 566" width="100%" role="img" aria-label="烬羽 C0 操作循环：热启动切人引魂入场群播印，冷启动站场短按铺底；右侧为普攻铺印、满八层自动引爆、余烬窗三节点的自动自燃环，左侧短按引燃汇入累积流、长按猛叠直入引爆，焚天万烬经引爆节点结算"><defs><marker id="jy0" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#64748b"/></marker><marker id="jy0g" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker></defs><rect x="388" y="4" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="430" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 热启动</text><line x1="430" y1="36" x2="430" y2="64" stroke="#64748b" stroke-width="1.6" marker-end="url(#jy0)"/><rect x="345" y="68" width="170" height="52" rx="9" fill="#fbe7ef" stroke="#c26787"/><text x="430" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#7a2f4c" font-family="Consolas,monospace">切人 引魂入场</text><text x="430" y="111" text-anchor="middle" font-size="11" fill="#a04c6b">群播印 ＋ 大火区 ＋ 回炉火</text><rect x="96" y="4" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="138" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 冷启动</text><line x1="138" y1="36" x2="138" y2="208" stroke="#64748b" stroke-width="1.6" marker-end="url(#jy0)"/><text x="146" y="130" text-anchor="start" font-size="10.5" fill="#5a6578">站场自起</text><line x1="430" y1="120" x2="430" y2="148" stroke="#64748b" stroke-width="1.6" marker-end="url(#jy0)"/><text x="438" y="138" text-anchor="start" font-size="10.5" fill="#5a6578">入场即有印</text><rect x="345" y="152" width="170" height="56" rx="9" fill="#eef1f4" stroke="#94a3b8"/><text x="430" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#334155" font-family="Consolas,monospace">A 普攻 4 段</text><text x="430" y="195" text-anchor="middle" font-size="11" fill="#5a6578">播 1 层印 · 攒炉火</text><rect x="340" y="282" width="180" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="430" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">满 8 层 → 自动引爆</text><text x="430" y="325" text-anchor="middle" font-size="11" fill="#b45309">命中即炸 · 按层结算</text><rect x="345" y="422" width="170" height="56" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="430" y="446" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">【余烬窗】</text><text x="430" y="465" text-anchor="middle" font-size="11" fill="#b45309">普攻强化 · 攒火 ×1.5</text><line x1="430" y1="208" x2="430" y2="278" stroke="#b45309" stroke-width="2" marker-end="url(#jy0g)"/><text x="438" y="230" text-anchor="start" font-size="10.5" font-weight="700" fill="#b45309">印记逐层累积</text><line x1="430" y1="342" x2="430" y2="418" stroke="#b45309" stroke-width="2" marker-end="url(#jy0g)"/><text x="438" y="384" text-anchor="start" font-size="10.5" font-weight="700" fill="#b45309">开窗 / 刷新</text><path d="M515,450 H738 V180 H519" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#jy0)"/><text x="626" y="468" text-anchor="middle" font-size="10.5" fill="#5a6578">窗内普攻继续铺 ↺</text><rect x="50" y="212" width="170" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="135" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">短按 E 引燃</text><text x="135" y="255" text-anchor="middle" font-size="11" fill="#3b6db0">零成本补印</text><rect x="50" y="286" width="170" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="135" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">长按 E 引燃</text><text x="135" y="329" text-anchor="middle" font-size="11" fill="#3b6db0">炉火≥30% · 猛叠印记</text><line x1="220" y1="238" x2="422" y2="238" stroke="#64748b" stroke-width="1.6" marker-end="url(#jy0)"/><circle cx="430" cy="238" r="4" fill="#b45309"/><line x1="220" y1="312" x2="336" y2="312" stroke="#b45309" stroke-width="2" marker-end="url(#jy0g)"/><rect x="548" y="282" width="172" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="634" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">Q 焚天·万烬</text><text x="634" y="325" text-anchor="middle" font-size="11" fill="#b45309">全场大引爆 · 拉满炉火</text><line x1="548" y1="312" x2="524" y2="312" stroke="#b45309" stroke-width="2" marker-end="url(#jy0g)"/><text x="20" y="496" font-size="10.5" fill="#5a6578">脚注：引爆不返炉火（单向阀）；完美闪避 / 弹反回一小笔炉火，喂给长按；印记不随时间衰减，窗内火够就长按。</text><text x="20" y="514" font-size="10.5" fill="#5a6578">热启 ＝ 切人「引魂入场」群播印 ＋ 回炉火（C0 即有）；冷启 ＝ 站场短按铺底。Q 的大引爆经由环上「引爆」节点结算。</text><text x="20" y="532" font-size="10.5" fill="#5a6578">图例：绿 ＝ 开始 · 粉 ＝ 联动 · 金 ＝ 引爆与窗口；右环 ＝ 自动自燃环（满层自炸，无需按键引爆）；</text><text x="20" y="550" font-size="10.5" fill="#5a6578">左列 ＝ 主动加速器（圆点 ＝ 汇入累积流）。</text></svg>
+<figcaption>图 1 · 操作循环示意图（C0）：右环 ＝ 自动自燃环（铺印 → 满 8 层自炸 → 余烬窗），左列 ＝ 短按 / 长按 / 大招三个按键加速器</figcaption>
+</figure>
+<figure>
+<svg viewBox="0 0 760 582" width="100%" role="img" aria-label="烬羽满配操作循环：热启动切人群播印，冷启动站场铺底，自动自燃环带 C3 十层、C4 催熟与 C5 提速，C2 手动提前引爆与焚天万烬均经引爆节点结算，C6 野燔满层引爆全场连环"><defs><marker id="jyf" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#64748b"/></marker><marker id="jyfg" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker></defs><rect x="388" y="4" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="430" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 热启动</text><line x1="430" y1="36" x2="430" y2="64" stroke="#64748b" stroke-width="1.6" marker-end="url(#jyf)"/><rect x="345" y="68" width="170" height="52" rx="9" fill="#fbe7ef" stroke="#c26787"/><text x="430" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#7a2f4c" font-family="Consolas,monospace">切人 引魂入场</text><text x="430" y="111" text-anchor="middle" font-size="11" fill="#a04c6b">群播印 ＋ 回炉火</text><rect x="96" y="4" width="84" height="32" rx="16" fill="#e2f3dd" stroke="#5a9e4a"/><text x="138" y="25" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f6323">▶ 冷启动</text><line x1="138" y1="36" x2="138" y2="208" stroke="#64748b" stroke-width="1.6" marker-end="url(#jyf)"/><text x="146" y="130" text-anchor="start" font-size="10.5" fill="#5a6578">站场自起</text><line x1="430" y1="120" x2="430" y2="148" stroke="#64748b" stroke-width="1.6" marker-end="url(#jyf)"/><text x="438" y="138" text-anchor="start" font-size="10.5" fill="#5a6578">入场即有印</text><rect x="345" y="152" width="170" height="56" rx="9" fill="#eef1f4" stroke="#94a3b8"/><text x="430" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#334155" font-family="Consolas,monospace">A 普攻</text><text x="430" y="195" text-anchor="middle" font-size="11" fill="#5a6578">播印 · 攒炉火</text><rect x="340" y="282" width="180" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="430" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">满层引爆 → 野燔</text><text x="430" y="325" text-anchor="middle" font-size="11" fill="#b45309">C6：沿印记全场连环</text><rect x="345" y="422" width="170" height="56" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="430" y="446" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="Consolas,monospace">【余烬窗】</text><text x="430" y="465" text-anchor="middle" font-size="11" fill="#b45309">C5：时长 ＋ · 攒速 ＋</text><line x1="430" y1="208" x2="430" y2="278" stroke="#b45309" stroke-width="2" marker-end="url(#jyfg)"/><text x="438" y="230" text-anchor="start" font-size="10.5" font-weight="700" fill="#b45309">累积（C3：上限 10 层）</text><line x1="430" y1="342" x2="430" y2="418" stroke="#b45309" stroke-width="2" marker-end="url(#jyfg)"/><text x="438" y="384" text-anchor="start" font-size="10.5" font-weight="700" fill="#b45309">连环 ＝ 多次开窗</text><path d="M515,450 H738 V180 H519" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#jyf)"/><text x="626" y="468" text-anchor="middle" font-size="10.5" fill="#5a6578">窗内继续铺 ↺</text><rect x="50" y="212" width="170" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="135" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">短按 E 引燃</text><text x="135" y="255" text-anchor="middle" font-size="11" fill="#3b6db0">补印 · 冷启铺底</text><rect x="50" y="286" width="170" height="52" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="135" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af" font-family="Consolas,monospace">长按 E 引燃</text><text x="135" y="329" text-anchor="middle" font-size="11" fill="#3b6db0">炉火≥30% · 猛叠</text><rect x="50" y="420" width="170" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="135" y="444" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">完美闪避 → E</text><text x="135" y="463" text-anchor="middle" font-size="11" fill="#b45309">C2：提前引爆 · 不等满层</text><line x1="220" y1="238" x2="422" y2="238" stroke="#64748b" stroke-width="1.6" marker-end="url(#jyf)"/><circle cx="430" cy="238" r="4" fill="#b45309"/><line x1="220" y1="312" x2="336" y2="312" stroke="#b45309" stroke-width="2" marker-end="url(#jyfg)"/><path d="M220,450 H396 V346" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#jyfg)"/><text x="300" y="441" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">手动引爆（C2）</text><rect x="548" y="282" width="172" height="60" rx="9" fill="#fdeecd" stroke="#b45309"/><text x="634" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="Consolas,monospace">Q 焚天·万烬</text><text x="634" y="325" text-anchor="middle" font-size="11" fill="#b45309">全场大引爆 · 拉满炉火</text><line x1="548" y1="312" x2="524" y2="312" stroke="#b45309" stroke-width="2" marker-end="url(#jyfg)"/><text x="20" y="512" font-size="10.5" fill="#5a6578">满配核心变化：C2 给出「主动提前引爆」新操作维度（左列新键，同样经「引爆」节点结算）；C6 把单点满层引爆升级为全场连环；</text><text x="20" y="530" font-size="10.5" fill="#5a6578">C3 层上限 10、C4 火区催熟（区内叠印更快）、C5 窗更长攒更快 —— 自燃环整体提速一档。</text><text x="20" y="548" font-size="10.5" fill="#5a6578">热启 ＝ 切人群播印 ＋ 回炉火；冷启 ＝ 站场短按铺底。注：Q 与 C2 的引爆均经由环上「引爆」节点结算。</text><text x="20" y="566" font-size="10.5" fill="#5a6578">图例：绿 ＝ 开始 · 灰 ＝ 铺垫 / 注入（圆点 ＝ 汇入流）· 金 ＝ 引爆与窗口；左列 ＝ 加速器，右环 ＝ 自燃环。</text></svg>
+<figcaption>图 1b · 操作循环示意图（满配对照）：冷 / 热双入口；C2 主动引燃成为新加速器，C6 野燔把满层引爆升级为全场连环，C3 / C5 让环转得更快</figcaption>
+</figure>
 
   <aside class="note-aside" data-key="note-mechanics">
     <div class="note-label">📝 评审备注 · 贰<span class="clear-btn" data-clear="note-mechanics">清空</span></div>
@@ -2833,7 +2779,7 @@
       </div>
       <div class="skill-desc">
         <p><span class="dl">表现</span>烬羽被切换上场时，提灯横扫入场，洒下一大片青焰。</p>
-        <p><span class="dl">玩法</span>切人上场<strong>触发一次</strong> —— 入场<strong>播一片余烬印记</strong>（覆盖前方一群敌人）+ 落一块<strong>大火区</strong> + <strong>给自身一笔炉火</strong>。一上场就把场子「铺好底、续上火」，无缝接管后续猛铺。<strong>铺场 + 接管</strong>型联动。</p>
+        <p><span class="dl">玩法</span>切人上场<strong>触发一次</strong>（消耗协力能量，见「伍」资源流转图）—— 入场<strong>播一片余烬印记</strong>（覆盖前方一群敌人）+ 落一块<strong>大火区</strong> + <strong>给自身一笔炉火</strong>。一上场就把场子「铺好底、续上火」，无缝接管后续猛铺。<strong>铺场 + 接管</strong>型联动。</p>
       </div>
     </div>
 
@@ -2882,7 +2828,7 @@
     </div>
   </div>
 
-  <p style="font-size: 13px; color: var(--muted);">📦 逐资产、逐帧的动作 / 特效 / 程序需求（落地方向）见「捌 · 资源清单」；本设计稿到「设计 / 审阅」层。</p>
+  <p style="font-size: 13px; color: var(--muted);">📦 逐资产、逐帧的动作 / 特效 / 程序需求（落地方向）见「玖 · 资源清单」；本设计稿到「设计 / 审阅」层。</p>
 
   <aside class="note-aside" data-key="note-moveset">
     <div class="note-label">📝 评审备注 · 叁<span class="clear-btn" data-clear="note-moveset">清空</span></div>
@@ -2891,12 +2837,50 @@
 </section>
 
 <!-- ============================================================
-     肆 · 核心机制 / 资源系统(深入)   🟡 按角色 · 可选
+     肆 · 配队协力   🟡 按项目 · 可选
+     <三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除；按项目 conventions>
+     删整章时记得同步页尾 SECTIONS 数组(去掉 team 一行)。
+     ============================================================ -->
+<section id="team">
+  <h2>肆 · 配队协力</h2>
+  <p style="font-size: 14px; color: var(--muted);">《星澜纪》三人队（一主双辅）+ 切人联动技 + 共享「协力能量」槽。烬羽是<strong>主 C</strong>，双辅服务她的「铺满 → 连环引爆」窗口。</p>
+
+  <h3>队伍模型</h3>
+  <table>
+    <thead><tr><th style="width:140px">位置</th><th>角色</th><th>职责</th></tr></thead>
+    <tbody>
+      <tr><td class="phase">主 C</td><td><strong>烬羽</strong></td><td>核心出伤 = <strong>满层连环引爆</strong>收割（短轴自燃 + 长轴猛铺 + 大招全场大引爆）</td></tr>
+      <tr><td class="phase">辅助一</td><td>铺场 / 控场</td><td><strong>聚怪 + 站桩窗</strong>：把散开的敌人拢成一堆，让烬羽一次长按 / 一发联动就能把印记<strong>铺满一整片</strong>（铺得越集中，连环自燃越密）</td></tr>
+      <tr><td class="phase">辅助二</td><td>增益 / 续航</td><td><strong>火增伤 + 回炉火 + 缩 CD</strong>：抬烬羽的火系伤害乘区、帮她把「单向不返」的炉火补回来、缩短引燃 / 大招间歇</td></tr>
+    </tbody>
+  </table>
+
+  <h3>协同链路</h3>
+  <ol>
+    <li><strong>铺场</strong>：辅助聚怪 → 烬羽「引魂入场」联动一发铺一片印 + 给自己续炉火。</li>
+    <li><strong>猛铺</strong>：增益辅助续炉火 → 烬羽长按引燃对一堆敌人猛叠印 → 连环自燃。</li>
+    <li><strong>收割</strong>：终结能量满 → 烬羽大招「焚天·万烬」全场连环大引爆 + 满炉火 + 长窗；协力能量满 → 队友切人协力 ／ 烬羽「引魂入场」再铺一片。</li>
+    <li><strong>正反馈</strong>：<strong>烬羽每次引爆额外攒一笔协力能量</strong> → 连环引爆 = 协力能量快速回满 → 更快轮到队友切人协力与下一次联动铺场（大招走独立的「终结能量」，与引爆解耦）。「铺爆一片」既出伤、又喂协力，双重收益。</li>
+  </ol>
+
+  <h3>协力能量正反馈（设计点）</h3>
+  <div class="philosophy" style="font-size:14px;">
+    把「引爆」和「协力能量」绑定 —— <em>引爆越多、协力回得越快</em>。这让烬羽的「延迟引爆」节奏天然驱动整队的协力节奏：她铺爆一片 → 协力满 → 队友切人放协力技 ／ 换人联动再铺一轮。配队的爽点和烬羽个人的爽点同频。
+  </div>
+
+  <aside class="note-aside" data-key="note-team">
+    <div class="note-label">📝 评审备注 · 肆<span class="clear-btn" data-clear="note-team">清空</span></div>
+    <div class="note-content" contenteditable="true"></div>
+  </aside>
+</section>
+
+<!-- ============================================================
+     伍 · 核心机制 / 资源系统(深入)   🟡 按角色 · 可选
      <有特殊资源 / 状态系统的角色在此拎一章深入；没有则整章删除>
      删整章时记得同步页尾 SECTIONS 数组(去掉 resource-system 一行)。
      ============================================================ -->
 <section id="resource-system">
-  <h2>肆 · 资源系统（深入）</h2>
+  <h2>伍 · 资源系统（深入）</h2>
   <p style="font-size: 14px; color: var(--muted);">烬羽有<strong>敌方印记 + 己方炉火 + 己方余烬窗</strong>三套互锁系统，贰章一句话讲不透，故拎一章深入精确数值（占位值 / 相对量，<strong>绝对面板待数值策划定</strong>）。</p>
 
   <h3>系统 A · 余烬印记（敌方 DoT 层）</h3>
@@ -2906,7 +2890,7 @@
       <tr><td class="phase">每层效果</td><td>一道灼烧 DoT（持续掉血），多层叠加</td></tr>
       <tr><td class="phase">叠层来源</td><td>普攻每段 +1 / 短按引燃 +少量 / 长按引燃每 tick +层 / 联动入场一次性 +一片 / 弹反 +几层 / 空攻 +层</td></tr>
       <tr><td class="phase">引爆阈值</td><td><strong>8 层</strong>（C3 后 <strong>10 层</strong>）→ <strong>自动引爆</strong>（命中即炸，非手动）</td></tr>
-      <tr><td class="phase">引爆产出</td><td>按「引爆时层数」结算的<strong>火爆 AOE</strong>（自身 + 周围）+ <strong>开 / 刷新余烬窗</strong></td></tr>
+      <tr><td class="phase">引爆产出</td><td>按「引爆时层数 ＋ 当刻增益」结算（dynamic）的<strong>火爆 AOE</strong>（自身 + 周围，伤害与判定范围随层数放大）+ <strong>开 / 刷新余烬窗</strong></td></tr>
       <tr><td class="phase">引爆<strong>不</strong>产出</td><td><strong>不返炉火</strong>（节流，见系统 B）</td></tr>
       <tr><td class="phase">印记存续</td><td><strong>不随时间衰减</strong>（见垃圾箱：曾设衰减、砍掉）；引爆 / 敌人死亡时清空该敌印记</td></tr>
     </tbody>
@@ -2976,7 +2960,7 @@
     <text x="600" y="158" text-anchor="middle" class="jy-rs" font-size="9.5">＋普攻攒 · ⟳自回</text>
     <line x1="600" y1="166" x2="600" y2="203" stroke="#bd8b2a" stroke-width="1.7" marker-end="url(#jy-qu)"/>
     <text x="845" y="150" text-anchor="middle" class="jy-rs" font-size="9.5">＋前台攻击 · 引爆额外攒</text>
-    <text x="845" y="164" text-anchor="middle" class="jy-rs" font-size="9.5">· 羁绊 +%</text>
+    
     <line x1="845" y1="172" x2="845" y2="203" stroke="#7e57c2" stroke-width="1.7" marker-end="url(#jy-qc)"/>
     <line x1="120" y1="303" x2="120" y2="334" stroke="#e8833a" stroke-width="2.1" marker-end="url(#jy-qf)"/>
     <text x="120" y="351" text-anchor="middle" class="jy-rs" font-size="9.5">－引燃长按(耗 · 不返)</text>
@@ -2997,25 +2981,25 @@
   </figure>
 
   <aside class="note-aside" data-key="note-resource-system">
-    <div class="note-label">📝 评审备注 · 肆<span class="clear-btn" data-clear="note-resource-system">清空</span></div>
+    <div class="note-label">📝 评审备注 · 伍<span class="clear-btn" data-clear="note-resource-system">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     伍 · 养成 / 命座   🟢 通用必有
+     陆 · 养成 / 命座   🟢 通用必有
      养成形式按项目(命座 / 技能树 / 天赋…由 conventions 定义)
      ============================================================ -->
 <section id="progression">
-  <h2>伍 · 养成 / 命座</h2>
-  <p style="font-size: 14px; color: var(--muted);">《星澜纪》= 抽卡 gacha：等级 + <strong>命座 C0–C6</strong> + 养成物套装。命座按 <strong>5 段付费哲学</strong>：C0 必保完整 / C2 质变拐点 / C6 机制变质。<strong>烬羽 C0 核心循环即完整</strong>，命座是「数值补 + 两次质变跳点」，不是「必须满命才能玩」。<strong>数值健康度（梯度是否在健康区）放下一章「柒 · 数值建模」验证。</strong></p>
+  <h2>陆 · 养成 / 命座</h2>
+  <p style="font-size: 14px; color: var(--muted);">《星澜纪》= 抽卡 gacha：等级 + <strong>命座 C0–C6</strong> + 养成物套装。命座按 <strong>5 段付费哲学</strong>：C0 必保完整 / C2 质变拐点 / C6 机制变质。<strong>烬羽 C0 核心循环即完整</strong>，命座是「数值补 + 两次质变跳点」，不是「必须满命才能玩」。<strong>数值健康度（梯度是否在健康区）放「捌 · 数值建模」验证。</strong></p>
 
   <h3>命座 C0–C6</h3>
   <table>
     <thead><tr><th style="width:70px">命座</th><th>效果</th><th>段位定位</th></tr></thead>
     <tbody>
       <tr><td class="phase">C0</td><td>印记 / 自燃 / 炉火 / 余烬窗 核心循环完整可用</td><td>必保完整</td></tr>
-      <tr><td class="phase">C1</td><td>印记每层 DoT +持续 + 火区时长 +20%</td><td>数值小补</td></tr>
+      <tr><td class="phase">C1</td><td>印记每层 DoT <strong>+20%</strong> + 火区时长 +20%</td><td>数值小补</td></tr>
       <tr><td class="phase" style="color:#b45309;">C2 ⭐</td><td><strong>解锁「主动引燃」</strong>：完美闪避后短时间内可<strong>手动提前引爆</strong>目标身上的印记（不必等满 8 层）</td><td><strong>质变拐点（新操作维度）</strong></td></tr>
       <tr><td class="phase">C3</td><td>印记上限 <strong>8 → 10</strong> + 引爆每层伤害 +系数</td><td>数值（提阈值 + 抬引爆收益）</td></tr>
       <tr><td class="phase">C4</td><td><strong>火区领域化</strong>：火区自动小幅扩张 + 场内「催熟」加速（区内敌人叠印更快）</td><td>效果改（铺场提效）</td></tr>
@@ -3027,6 +3011,18 @@
     5 段哲学落点：<strong>C0</strong> 完整（避免「必抽 C2」骂声）；<strong>C2</strong> 给「主动引燃」这个<em>新操作维度</em>（从「只能等自燃」到「能手动抢炸」）= 性价比拐点、故意诱导付费；<strong>C6</strong> 把「单点自燃」升级成「全场连环」= 机制翻天覆地的鲸鱼勋章。C1/C3/C5 平滑数值补，C4 改铺场效率。
   </div>
 
+  <h3>连点节奏（玩家实际购买里程碑 · 示例口径）</h3>
+  <p style="font-size:12.5px;color:var(--muted);">连点包怎么分由<strong>项目商业化设计</strong>定，此处按《星澜纪》常见节奏（1＋2 ／ 3＋4 ／ 5 ／ 6）示例；累计增益与「捌 · 数值建模」图 ① 曲线同源。</p>
+  <table>
+    <thead><tr><th>连点包</th><th>主题</th><th>累计增益</th><th>同轴检查</th></tr></thead>
+    <tbody>
+      <tr><td>1＋2 命连点</td><td>DoT 数值 ＋ 主动引燃（体验拐点包）</td><td>+22%</td><td>✅ 数值轴 ＋ 操作维度，不同轴；C1 与燎原 2 件同 DoT 轴 ＝ 每层 ≈ +30%（见「柒」审计）</td></tr>
+      <tr><td>＋3＋4 命</td><td>引爆抬轴 ＋ 铺场提效</td><td>+38%</td><td>✅ C3 与燎原 4 件同引爆轴系流派核心的刻意集中，受「满层才炸 ＋ 不返火」节流；C4 与窗内播印 ＋ 燎原 4 件同「铺印速度」轴（三源，终点受层上限封顶，见「柒」审计）</td></tr>
+      <tr><td>＋5 命</td><td>循环提速</td><td>+46%</td><td>⚠️ C5 与长明 4 件 ＋ 窗内机制同攒火轴（三源 ≈ +95%，唯一黄灯，两道单向阀兜底，见「柒」审计）</td></tr>
+      <tr><td>＋6 命</td><td>野燔质变（收官）</td><td>+105%</td><td>✅ 野燔与 C3 ／ 燎原 4 件同属「引爆轴」的刻意集中（见「柒」审计）；不开新数值轴，机制维度（全场连环）独享</td></tr>
+    </tbody>
+  </table>
+
   <h3>养成物套装（圣痕类 2 / 4 件套）</h3>
   <table>
     <thead><tr><th>套装</th><th>2 件套</th><th>4 件套</th></tr></thead>
@@ -3035,54 +3031,74 @@
       <tr><td class="phase">「长明」</td><td>余烬窗内伤害 +10%</td><td>引爆后 6s 内炉火攒速 +30%（喂下一轮猛铺）</td></tr>
     </tbody>
   </table>
-  <p style="font-size: 13px; color: var(--muted);">套装定位：单条 4 件套 ≈ 一个质变命座量级（条件触发 +30~50%），不盖过满命主轴（见「柒」§五自检）。</p>
+  <p style="font-size: 13px; color: var(--muted);">套装定位：单条 4 件套 ≈ 一个质变命座量级（条件触发 +30~50%），不盖过满命主轴（见「捌」§五自检）。</p>
 
   <aside class="note-aside" data-key="note-progression">
-    <div class="note-label">📝 评审备注 · 伍<span class="clear-btn" data-clear="note-progression">清空</span></div>
+    <div class="note-label">📝 评审备注 · 陆<span class="clear-btn" data-clear="note-progression">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
-<!-- ============================================================
-     陆 · 配队协力   🟡 按项目 · 可选
-     <三人队 / 有协同机制的项目才有；单机 / 买断制项目整章删除；按项目 conventions>
-     删整章时记得同步页尾 SECTIONS 数组(去掉 team 一行)。
-     ============================================================ -->
-<section id="team">
-  <h2>陆 · 配队协力</h2>
-  <p style="font-size: 14px; color: var(--muted);">《星澜纪》三人队（一主双辅）+ 切人联动技 + 共享「协力能量」槽。烬羽是<strong>主 C</strong>，双辅服务她的「铺满 → 连环引爆」窗口。</p>
 
-  <h3>队伍模型</h3>
+<!-- ============================================================
+     柒 · 属性投放与堆叠审计   🟢 通用必有
+     ============================================================ -->
+<section id="stacking-audit">
+  <h2>柒 · 属性投放与堆叠审计</h2>
+    <p style="font-size:13.5px;color:var(--muted);">建模前先把「同一属性跨来源（机制 ＋ 命座 ＋ 套装）」的极限堆叠逐线核对 —— 命座与养成物是玩家花钱买的，同轴总量必须显式审计（写法见 <code>effect-progression-design.md § 三</code>）。</p>
   <table>
-    <thead><tr><th style="width:140px">位置</th><th>角色</th><th>职责</th></tr></thead>
+    <thead><tr><th>谁吃到</th><th>属性</th><th>来源与量</th></tr></thead>
     <tbody>
-      <tr><td class="phase">主 C</td><td><strong>烬羽</strong></td><td>核心出伤 = <strong>满层连环引爆</strong>收割（短轴自燃 + 长轴猛铺 + 大招全场大引爆）</td></tr>
-      <tr><td class="phase">辅助一</td><td>铺场 / 控场</td><td><strong>聚怪 + 站桩窗</strong>：把散开的敌人拢成一堆，让烬羽一次长按 / 一发联动就能把印记<strong>铺满一整片</strong>（铺得越集中，连环自燃越密）</td></tr>
-      <tr><td class="phase">辅助二</td><td>增益 / 续航</td><td><strong>火增伤 + 回炉火 + 缩 CD</strong>：抬烬羽的火系伤害乘区、帮她把「单向不返」的炉火补回来、缩短引燃 / 大招间歇</td></tr>
+      <tr><td rowspan="7">仅自己</td><td>窗口增伤</td><td>余烬窗 +30%（机制）‖ 长明 2 件 +10%（窗内）→ 窗口型合计 40%</td></tr>
+      <tr><td>印记 DoT / 层</td><td>C1 +20% ‖ 燎原 2 件 +10% → 每层 ≈ +30%</td></tr>
+      <tr><td>引爆强度</td><td>C3 每层系数↑ ‖ 燎原 4 件引爆补播 2 层 ‖ C6 野燔全场连环</td></tr>
+      <tr><td>攒火提速</td><td>窗内 ×1.5（机制）‖ C5 一档 ‖ 长明 4 件 +30%（引爆后 6s）</td></tr>
+      <tr><td>铺印速度</td><td>余烬窗普攻形态播印 +1（机制）‖ C4 火区催熟 ‖ 燎原 4 件引爆补播 2 层 → 三源同轴</td></tr>
+      <tr><td>窗口时长</td><td>机制窗时长封顶 ‖ C5 上限 +一段 ‖ 大招长窗（刷新不突破当前上限）</td></tr>
+      <tr><td>面板词条</td><td>暴击赛道（CR : CD ＝ 1 : 2，如 65% / 130%）＋ 攻击力；<strong>不主堆增伤</strong>（避开加法稀释，见「捌」图 ③）</td></tr>
+      <tr><td>敌人身上</td><td>余烬印记</td><td>引爆介质；上限 8 层（C3 后 10 层）、不随时间衰减</td></tr>
+      <tr><td>配队</td><td>协力能量</td><td>引爆 → 协力能量正反馈（见「肆 · 配队协力」）</td></tr>
     </tbody>
   </table>
-
-  <h3>协同链路</h3>
-  <ol>
-    <li><strong>铺场</strong>：辅助聚怪 → 烬羽「引魂入场」联动一发铺一片印 + 给自己续炉火。</li>
-    <li><strong>猛铺</strong>：增益辅助续炉火 → 烬羽长按引燃对一堆敌人猛叠印 → 连环自燃。</li>
-    <li><strong>收割</strong>：协力能量满 → 烬羽大招「焚天·万烬」全场连环大引爆 + 满炉火 + 长窗。</li>
-    <li><strong>正反馈</strong>：<strong>烬羽每次引爆额外攒一笔协力能量</strong> → 连环引爆 = 协力能量快速回满 → 更快轮到下一次大招 / 队友切人协力。「铺爆一片」既出伤、又喂协力，双重收益。</li>
-  </ol>
-
-  <h3>协力能量正反馈（设计点）</h3>
-  <div class="philosophy" style="font-size:14px;">
-    把「引爆」和「协力能量」绑定 —— <em>引爆越多、协力回得越快</em>。这让烬羽的「延迟引爆」节奏天然驱动整队的协力节奏：她铺爆一片 → 协力满 → 队友切人放协力技 / 烬羽放大招 → 再开一轮。配队的爽点和烬羽个人的爽点同频。
+  <h3>极限堆叠 · 来源构成（设计侧投放，同刻叠满取最坏情况）</h3>
+  <figure>
+<svg viewBox="0 0 760 272" width="100%" role="img" aria-label="烬羽属性极限堆叠横条：窗口增伤机制三十加长明二件十合计四十，印记每层命座二十加燎原二件十约三十，攒火提速机制五十命座十五长明四件三十约九十五为唯一三源线"><g font-size="11.5" fill="#5a6578"><rect x="170" y="10" width="11" height="11" fill="#3b82f6"/><text x="186" y="20">机制自带</text><rect x="290" y="10" width="11" height="11" fill="#1e40af"/><text x="306" y="20">命座</text><rect x="380" y="10" width="11" height="11" fill="#b45309"/><text x="396" y="20">养成物套装</text></g><line x1="170" y1="40" x2="170" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="170" y="230" text-anchor="middle" font-size="10" fill="#5a6578">0%</text><line x1="280" y1="40" x2="280" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="280" y="230" text-anchor="middle" font-size="10" fill="#5a6578">25%</text><line x1="390" y1="40" x2="390" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="390" y="230" text-anchor="middle" font-size="10" fill="#5a6578">50%</text><line x1="500" y1="40" x2="500" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="500" y="230" text-anchor="middle" font-size="10" fill="#5a6578">75%</text><line x1="610" y1="40" x2="610" y2="212" stroke="#e2e8f0" stroke-width="1"/><text x="610" y="230" text-anchor="middle" font-size="10" fill="#5a6578">100%</text><text x="160" y="69" text-anchor="end" font-size="12.5" fill="#1f2937">窗口增伤</text><rect x="170" y="52" width="132" height="26" fill="#3b82f6"/><text x="236" y="69" text-anchor="middle" font-size="10" fill="#ffffff">机制 30</text><rect x="302" y="52" width="44" height="26" fill="#b45309"/><text x="324" y="48" text-anchor="middle" font-size="9.5" fill="#b45309">长明 10</text><text x="356" y="69" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">＝ 40%（窗口型）</text><text x="160" y="125" text-anchor="end" font-size="12.5" fill="#1f2937">印记 DoT / 层</text><rect x="170" y="108" width="88" height="26" fill="#1e40af"/><text x="214" y="125" text-anchor="middle" font-size="10" fill="#ffffff">C1 20</text><rect x="258" y="108" width="44" height="26" fill="#b45309"/><text x="280" y="104" text-anchor="middle" font-size="9.5" fill="#b45309">燎原 10</text><text x="312" y="125" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">＝ +30%</text><text x="160" y="181" text-anchor="end" font-size="12.5" fill="#1f2937">攒火提速</text><rect x="170" y="164" width="220" height="26" fill="#3b82f6"/><text x="280" y="181" text-anchor="middle" font-size="10" fill="#ffffff">窗内 ×1.5 ≈ 50</text><rect x="390" y="164" width="66" height="26" fill="#1e40af"/><text x="423" y="181" text-anchor="middle" font-size="10" fill="#ffffff">C5 ≈ 15</text><rect x="456" y="164" width="132" height="26" fill="#b45309"/><text x="522" y="181" text-anchor="middle" font-size="10" fill="#ffffff">长明 30</text><text x="598" y="181" text-anchor="start" font-size="11.5" font-weight="700" fill="#92400e">≈ +95%</text><text x="20" y="246" font-size="10.5" fill="#5a6578">注：C5 为「一档」性描述，图中段取占位值 15 示意。</text><text x="20" y="262" font-size="10.5" fill="#5a6578">⚠ 攒火提速是唯一三源同刻线，由「长按持续耗火 ＋ 引爆不返火」两道单向阀兜底，极限值交数值确认。</text></svg>
+<figcaption>图 0 · 属性极限堆叠：分段按来源着色（机制 / 命座 / 套装），条尾为极限合计；攒火提速是唯一三源同刻线</figcaption>
+</figure>
+  <div class="anno-box">
+    <div class="anno-title">📐 属性堆叠审计 · 怎么算 · 为什么 · 结果</div>
+    <p><span class="anno-k">怎么算</span>把机制、命座、套装里投向同一属性的条目全部同刻叠满取最坏情况（满层印记 · 余烬窗内 · 引爆后 6s 长明窗）。</p>
+    <p><span class="anno-k">为什么</span>烬羽的强化全部汇入「铺印 → 引爆」单轴，且余烬窗自带「引爆喂引爆」正反馈 —— 雪球型角色必须显式核清「反馈有没有被夹住」，不能只看单条文案。</p>
+    <p><span class="anno-k">结果</span>六条线五绿一黄 —— 唯一黄灯是攒火提速三源同刻 ≈ +95%，由两道单向阀兜底、极限值交数值确认；单次引爆规模被层上限硬封顶，无爆炸组合。</p>
   </div>
-
-  <aside class="note-aside" data-key="note-team">
-    <div class="note-label">📝 评审备注 · 陆<span class="clear-btn" data-clear="note-team">清空</span></div>
+  <h3>极限同刻判定</h3>
+  <table>
+    <thead><tr><th>属性线</th><th>极限构成</th><th>判定</th></tr></thead>
+    <tbody>
+      <tr><td>窗口增伤</td><td>余烬窗 +30%（机制）‖ 长明 2 件 +10%（窗内）→ 窗口型合计 40%</td><td>✅ 窗口型与常驻分桶；余烬窗 30% 口径稀释后 ≈ ×1.1~1.3（见「捌」图 ③），含长明 2 件的 40% 口径同样有界</td></tr>
+      <tr><td>印记 DoT</td><td>C1 +20% ‖ 燎原 2 件 +10% → 每层 ≈ +30%（层上限 8 · C3 后 10）</td><td>✅ 随层数线性、层上限 10 封顶；C1 的火区时长 +20% 系时长口径，不入伤害轴</td></tr>
+      <tr><td>引爆轴</td><td>C3 每层系数↑ ‖ 燎原 4 件引爆补播 2 层 ‖ C6 野燔全场连环 → 同轴集中</td><td>✅ 系核心机制的刻意集中，受「满层才炸 ＋ 引爆不返火」节流</td></tr>
+      <tr><td>攒火提速</td><td>窗内 ×1.5（机制 ≈ 50）‖ C5 一档（占位 15）‖ 长明 4 件 +30%（引爆后 6s）→ 三源同刻 ≈ +95%</td><td>⚠️ 唯一黄灯 —— 由「长按持续耗火 ＋ 引爆不返火」两道单向阀兜底；极限值标注交数值确认</td></tr>
+      <tr><td>铺印速度</td><td>窗内播印 +1 ‖ C4 催熟 ‖ 燎原 4 件补播 2 层 → 三源同刻</td><td>✅ 全部落在「更快到满层」—— 终点被层上限 8（C3 后 10）与按层结算封顶，提速只加快引爆频率（同兜底 ③）</td></tr>
+      <tr><td>窗口时长</td><td>机制封顶 ‖ C5 上限 +一段 ‖ 大招长窗 → 封顶值可被 C5 抬一段</td><td>✅ 抬后仍是硬封顶，连环刷新不突破（同兜底 ④）</td></tr>
+    </tbody>
+  </table>
+  <h3>四道兜底机制</h3>
+  <ul>
+    <li><strong>炉火单向不返</strong> —— 挣得到、花得掉、绝不回退，引爆不返炉火：切断「经由炉火」的自循环；「引爆喂引爆」的雪球只剩余烬窗一条路，且被窗时长封顶夹住（单向阀 ①）。</li>
+    <li><strong>长按引燃持续耗炉火</strong>（炉火 ≥ 30% 才能启动）—— 攒火提速的产出被消耗侧对冲，不能无脑长按糊脸（单向阀 ②）。</li>
+    <li><strong>印记层上限 8（C3 后 10）硬封顶</strong> —— 引爆按层数结算，提速只加快引爆频率、单次引爆规模有界（行为限幅）。</li>
+    <li><strong>余烬窗时长封顶</strong> —— 连环引爆能刷新但不突破上限；窗口型收益（余烬窗 ＋ 长明）与常驻分桶（时间限幅）。</li>
+  </ul>
+  <div class="philosophy"><strong>整体判定</strong>：烬羽的投放呈「<em>一黄五绿</em>」—— 全部强化汇入「铺印 → 引爆」单轴，窗口型收益与常驻分桶；唯一黄灯是攒火提速三源同刻 ≈ +95%，由「长按持续耗火 ＋ 引爆不返火」两道单向阀兜底，且提速只加快引爆频率、单次引爆规模被层上限硬封顶。极限同刻（满层 ＋ 余烬窗 ＋ 长明窗）的单次引爆有界，无爆炸组合 —— 数值健康的证明由「捌 · 数值建模」①~⑤ 图完成；唯一交数值确认的是攒火提速极限值。</div>
+  <aside class="note-aside" data-key="note-stacking-audit">
+    <div class="note-label">📝 评审备注 · 柒<span class="clear-btn" data-clear="note-stacking-audit">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     柒 · 数值建模   🟢 通用必有 · 🔴 硬标准章
+     捌 · 数值建模   🟢 通用必有 · 🔴 硬标准章
      ------------------------------------------------------------
      🔴 本章必填,图表必须配齐,不许缩水:
        5 张 SVG 图 —— ① 命座养成曲线 ② 逐级边际 ③ 增伤区稀释 ④ 场景伤害梯度 ⑤ 机制专属曲线
@@ -3093,7 +3109,8 @@
               绝对伤害需代入项目真实面板复算。详见 references/numbers-and-progression.md。
      ============================================================ -->
 <section id="numbers">
-  <h2>柒 · 数值建模 <span style="color: #c0392b; font-size: 14px;">🔴 必填硬章 · 图表必须配齐</span></h2>
+  <h2>捌 · 数值建模 <span style="color: #c0392b; font-size: 14px;">🔴 必填硬章 · 图表必须配齐</span></h2>
+
   <p style="font-size: 14px; color: var(--muted);">用《星澜纪》<strong>乘区式</strong>（技能 × 增伤 × 暴击，守方乘区归一化为 1）跑 C0→C6 并看几处边际。<strong>本章数值为相对指数 / 倍率</strong>（已归一化），<strong>绝对面板待数值策划定</strong>。PVP 临界点须用项目真实公式复核（别用简化式拍板）。<strong style="color:#c0392b;">5 张图缺一不可，每图配「怎么算 · 为什么 · 影响」三段注解 + 平衡自检表。</strong></p>
 
   <!-- ① 命座养成曲线 -->
@@ -3117,7 +3134,7 @@
         <line x1="80" y1="130" x2="680" y2="130" stroke="#e2e8f0"/><text x="72" y="134" text-anchor="end">180</text>
         <line x1="80" y1="50" x2="680" y2="50" stroke="#e2e8f0"/><text x="72" y="54" text-anchor="end">220</text>
       </g>
-      <polyline points="80,290 180,278 280,246 380,230 480,214 580,198 680,90" fill="none" stroke="#1e40af" stroke-width="2.5"/>
+      <polyline points="80,290 180,278 280,246 380,230 480,214 580,198 680,80" fill="none" stroke="#1e40af" stroke-width="2.5"/>
       <g font-size="12" fill="#1a2332" text-anchor="middle">
         <circle cx="80" cy="290" r="4" fill="#1e40af"/><text x="80" y="282">100</text>
         <circle cx="180" cy="278" r="4" fill="#1e40af"/><text x="180" y="270">106</text>
@@ -3125,7 +3142,7 @@
         <circle cx="380" cy="230" r="4" fill="#1e40af"/><text x="380" y="222">130</text>
         <circle cx="480" cy="214" r="4" fill="#1e40af"/><text x="480" y="206">138</text>
         <circle cx="580" cy="198" r="4" fill="#1e40af"/><text x="580" y="190">146</text>
-        <circle cx="680" cy="90" r="5.5" fill="#b45309"/><text x="672" y="82" fill="#b45309" text-anchor="end">205</text>
+        <circle cx="680" cy="80" r="5.5" fill="#b45309"/><text x="672" y="72" fill="#b45309" text-anchor="end">205</text>
       </g>
       <g font-size="12" fill="#5a6578" text-anchor="middle">
         <text x="80" y="318">C0</text><text x="180" y="318">C1</text><text x="280" y="318">C2</text>
@@ -3138,6 +3155,18 @@
       <p><span class="anno-k">怎么算</span>每命座效果折算成对「循环 DPS」的增益 %，在 C0 = 100 基准上<strong>累乘</strong>成累计指数（乘区式 技能 × 增伤 × 暴击，守方乘区归一化为 1）。C1 印记 / 火区补 +6% → 106；C2 主动引燃 +15% → 122；C3 上限 +2 + 引爆系数 +6.5% → 130；C4 铺场提效 +6% → 138；C5 窗 / 炉火 +6% → 146；C6 野燔（全场连环）+40% → 205。</p>
       <p><span class="anno-k">为什么</span>C2 / C6 做质变跳点（付费拐点 + 鲸鱼勋章），其余平滑补，符合 5 段付费哲学；C0 已完整可玩。</p>
       <p><span class="anno-k">影响</span>205 ÷ 100 = <strong>满命 +105%</strong>，落 +80~120% 健康带<strong>正中</strong>。质变跳点（C2 +15% / C6 +40%）明显高于平滑级（约 +6%），曲线有「两个台阶」的付费诱导感。</p>
+    </div>
+  </div>
+
+  <h3>连点里程碑（玩家实际购买节奏 · 示例口径）</h3>
+  <div style="background:#f4f8fd;border:1px solid #cbd5e1;border-radius:12px;padding:18px;margin:16px 0;">
+    <svg viewBox="0 0 560 250" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="烬羽连点里程碑：1加2命累计22%，3加4命38%，加5命46%，加6命105%"><line x1="50" y1="20" x2="50" y2="210" stroke="#cbd5e1"/><line x1="50" y1="210" x2="540" y2="210" stroke="#cbd5e1"/><g font-size="10" fill="#5a6578" text-anchor="end"><text x="46" y="213">0</text><text x="46" y="129">50%</text><text x="46" y="45">100%</text></g><g><rect x="78" y="173" width="80" height="37" fill="#93b6e8"/><rect x="196" y="146" width="80" height="64" fill="#93b6e8"/><rect x="314" y="132" width="80" height="78" fill="#3b6db0"/><rect x="432" y="33" width="80" height="177" fill="#b45309"/></g><g font-size="10.5" fill="#1f2937" text-anchor="middle"><text x="118" y="228">1＋2 命连点</text><text x="236" y="228">3＋4 命连点</text><text x="354" y="228">＋5 命</text><text x="472" y="228">＋6 命</text></g><g font-size="10.5" font-weight="700" fill="#1e40af" text-anchor="middle"><text x="118" y="167">+22%</text><text x="236" y="140">+38%</text><text x="354" y="126">+46%</text><text x="472" y="27" fill="#b45309">+105%</text></g></svg>
+    <div style="color:#5a6578;font-size:13px;margin-top:8px;line-height:1.7;">▲ 每个连点包一个主题：1＋2 ＝ DoT 数值 ＋ 主动引燃（体验拐点包）；3＋4 ＝ 引爆抬轴 ＋ 铺场提效；5 ＝ 循环提速；6 ＝ 野燔质变（收官）。包划分按项目商业化定，此处为《星澜纪》示例口径。</div>
+    <div class="anno-box">
+      <div class="anno-title">📐 连点里程碑 · 怎么算 · 为什么 · 结果</div>
+      <p><span class="anno-k">怎么算</span>按图 ① 累计指数（100 → 122 → 138 → 146 → 205）折算各连点包相对 C0 的增益。</p>
+      <p><span class="anno-k">为什么</span>玩家按「连点包」购买，逐命座柱状图看不出付费节奏；包怎么分由项目商业化定，此处为《星澜纪》示例口径（1＋2 ／ 3＋4 ／ 5 ／ 6）。</p>
+      <p><span class="anno-k">结果</span>1＋2 命 +22%（拐点体验包）／ 3＋4 命 +38% ／ ＋5 命 +46% ／ ＋6 命 +105%（收官）；包间同轴检查见陆章连点表与「柒 · 属性投放与堆叠审计」—— 攒火轴（C5 ＋ 长明 4 件）是唯一黄灯，已有两道单向阀兜底。</p>
     </div>
   </div>
 
@@ -3230,8 +3259,8 @@
     <svg viewBox="0 0 720 300" width="100%" style="max-width:680px;display:block;margin:0 auto;" role="img" aria-label="烬羽场景伤害梯度：群战多目标 100% 为基准（火系 AOE 主场），小怪精英混合约 85%，单 Boss 约 50%（无连环，落在群伤 C 单体 40 到 55% 健康带），PVP 约 60%，体现越多目标越强的群战收割定位">
       <line x1="80" y1="30" x2="80" y2="250" stroke="#94a3b8" stroke-width="1"/>
       <line x1="80" y1="250" x2="690" y2="250" stroke="#94a3b8" stroke-width="1"/>
-      <rect x="80" y="148" width="600" height="42" fill="#fdeaea" opacity="0.6"/>
-      <text x="676" y="144" text-anchor="end" font-size="10.5" fill="#c0392b">群伤 C 单体健康带 40~55%</text>
+      <rect x="80" y="184" width="600" height="18" fill="#fdeaea" opacity="0.6"/>
+      <rect x="88" y="34" width="11" height="11" fill="#fdeaea" stroke="#e8b4b4"/><text x="104" y="44" font-size="10.5" fill="#c0392b">粉带 ＝ 群伤 C 单体健康带 40~55%</text>
       <g font-size="11" fill="#94a3b8">
         <line x1="80" y1="190" x2="680" y2="190" stroke="#e2e8f0"/><text x="72" y="194" text-anchor="end">50%</text>
         <line x1="80" y1="130" x2="680" y2="130" stroke="#e2e8f0"/><text x="72" y="134" text-anchor="end">100%</text>
@@ -3304,8 +3333,8 @@
     </svg>
     <div class="anno-box">
       <div class="anno-title">📐 引爆收益 · 怎么算 · 为什么 · 影响</div>
-      <p><span class="anno-k">怎么算</span>引爆伤害 ≈ <code>基础 × (1 + 0.4 × (层数−1))</code>，<strong>线性</strong> —— 1 层 1.0×，每层 +0.4×；正常自燃在 8 层引爆 = <strong>3.8×</strong>；C3 提上限到 10 层 = <strong>4.6×</strong>（金色虚线延伸段）。</p>
-      <p><span class="anno-k">为什么</span>引爆收益<strong>线性随层数</strong> —— 「铺得越满、炸得越狠」要可预期、无突变（烬羽的质变在「连环 / 全场」而非「单次倍率跳」）。C3 抬上限 = 把单次引爆天花板从 3.8× 抬到 4.6×。</p>
+      <p><span class="anno-k">怎么算</span>引爆伤害 ≈ <code>基础 × (1 + 0.4 × (层数−1))</code>，<strong>线性</strong> —— 1 层 1.0×，每层 +0.4×；正常自燃在 8 层引爆 = <strong>3.8×</strong>；C3 提上限到 10 层 = <strong>4.6×</strong>（金色虚线延伸段，仅计上限分量）。</p>
+      <p><span class="anno-k">为什么</span>引爆收益<strong>线性随层数</strong> —— 「铺得越满、炸得越狠」要可预期、无突变（烬羽的质变在「连环 / 全场」而非「单次倍率跳」）。C3 抬上限 = 把单次引爆天花板从 3.8× 抬到 4.6×（图按 C0 斜率 0.4/层 线性示意 —— C3 的「每层系数↑」会让 C3 后整条曲线更陡、天花板高于 4.6×，系数值交数值定档，此处未画）。</p>
       <p><span class="anno-k">影响</span>满层引爆 ≈ 3.8×（C3 后 4.6×）对应单次自燃的「值得」感；但烬羽真正的爆发在<strong>连环</strong> —— 一片敌人各自 3.8× 同拍炸 + 大招全场大引爆，叠起来远超单体。引爆段相对普攻段约 <strong>8~12×</strong>（对应 §五「爆发 5~15×」）。线性曲线让玩家能心算「铺到几层炸划算」，强化「布局」决策。</p>
     </div>
   </div>
@@ -3322,30 +3351,32 @@
       <tr><td>暴击</td><td>CR:CD 1:2 不溢出</td><td>遵守（推荐 65% / 130%）</td><td>✅</td></tr>
       <tr><td>场景梯度（群伤 C 单体）</td><td>40~55%</td><td>单 Boss ~50%</td><td>✅</td></tr>
       <tr><td>养成物套装</td><td>4pc ≈ 质变命座量级</td><td>「燎原」4pc 引爆额外播 2 层（条件 +30~50%）</td><td>✅</td></tr>
-      <tr><td>PVP 满命 / 0 命</td><td>≤ ~1.8×</td><td>原始伤害梯度 2.05× 逼近上限；HP/防御不随命座涨，有效战力比 ≈ 1.65×</td><td>⚠️ 临界</td></tr>
+      <tr><td>PVP 满命 / 0 命</td><td>≤ ~1.8×</td><td>原始伤害梯度 2.05× 已超上限；HP/防御不随命座涨，有效战力比 ≈ 1.65×</td><td>⚠️ 临界</td></tr>
     </tbody>
   </table>
   <div class="anno-box">
-    <p><span class="anno-k">PVP 比怎么算</span>原始伤害梯度 = 累计指数比 205 ÷ 100 = <strong>2.05×</strong>；但 PVP 战力还含 HP / 防御（不随命座涨），把伤害提升摊进总战力后<strong>有效比 ≈ 1.65×</strong>（示例估算）。2.05× 看着越 1.8× 上限、有效 1.65× 又在区内 —— 正因临界，<strong>必须用项目真实 PVP 公式跑，别用简化式拍板</strong>。</p>
+    <div class="anno-title">📐 PVP 满命比 · 怎么算 · 结论</div>
+    <p><span class="anno-k">怎么算</span>原始伤害梯度 = 累计指数比 205 ÷ 100 = <strong>2.05×</strong>；但 PVP 战力还含 HP / 防御（不随命座涨），把伤害提升摊进总战力后<strong>有效比 ≈ 1.65×</strong>（示例估算）。</p>
+    <p><span class="anno-k">结论</span>2.05× 已越 1.8× 上限、有效 1.65× 又在区内 —— 正因临界，<strong>必须用项目真实 PVP 公式跑，别用简化式拍板</strong>。</p>
     <p><span class="anno-k">闭环结论</span>除 PVP 临界一项（需真实公式复核），其余 8 维全部落健康带。烬羽走「叠层 / 引爆 / 暴击」赛道规避增伤稀释，群战主场 / 单体短板是主动取舍，命座 +105% 健康梯度经建模验证落正中。</p>
   </div>
-  <p style="font-size:12.5px;color:var(--muted);">🔎 <strong>本完整稿暴露的方法论价值</strong>：gacha + PVP 语境下，§五 PVP 阈值主动拦下一个临界点（满命伤害梯度 2.05× 逼近 1.8× 上限），提示必须用<strong>项目真实 PVP 公式</strong>复核 —— 正是「用真实公式跑、别用简化式」的用例。阈值仅为示例口径，详见 references/numbers-and-progression.md。</p>
+  <p style="font-size:12.5px;color:var(--muted);">🔎 <strong>本完整稿暴露的方法论价值</strong>：gacha + PVP 语境下，§五 PVP 阈值主动拦下一个临界点（满命伤害梯度 2.05× 超 1.8× 上限），提示必须用<strong>项目真实 PVP 公式</strong>复核 —— 正是「用真实公式跑、别用简化式」的用例。阈值仅为示例口径，详见 references/numbers-and-progression.md。</p>
 
   <aside class="note-aside" data-key="note-numbers">
-    <div class="note-label">📝 评审备注 · 柒<span class="clear-btn" data-clear="note-numbers">清空</span></div>
+    <div class="note-label">📝 评审备注 · 捌<span class="clear-btn" data-clear="note-numbers">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     捌 · 资源清单(协作核心区)   🟢 通用必有
+     玖 · 资源清单(协作核心区)   🟢 通用必有
      6 大类:动作 / 特效 / 音效 / UI·HUD / 场景·演出 / Timeline·Prefab。
      · 「📚 参考」「📎 产出/协作」两列 + 「操作」列由 JS 自动注入,HTML 里只写数据列即可。
      · 每张表自动带「+ 新增资源」按钮 + 行划除 + 动态行数统计。
      · h4 标题含「复用」二字 → JS 自动加沙青降权视觉。
      ============================================================ -->
 <section id="assets">
-  <h2>捌 · 资源清单</h2>
+  <h2>玖 · 资源清单</h2>
 
   <!-- 重要 banner:以美术需求文档为主(按需保留/删除) -->
   <div style="background: linear-gradient(to right, #eaf2fb, #f0f6fc); border-left: 5px solid #c25030; border-radius: 6px; padding: 16px 20px; margin: 8px 0 24px; font-size: 14.5px;">
@@ -3399,13 +3430,17 @@
   <table class="res-table">
     <thead><tr><th>#</th><th>特效</th><th>资产命名</th><th>对应招式 / 机制</th></tr></thead>
     <tbody>
-      <tr><td>1</td><td>余烬印记叠层（L1~L8/L10）</td><td>Vfx_JinYu_Mark_L1~_L8</td><td>敌身印记层级视觉，层数越高越炽（接近 8「将燃」）</td></tr>
+      <tr><td>1</td><td>余烬印记叠层（L1~L8/L10）</td><td>Vfx_JinYu_Mark_L1~_L10（L9/L10 随 C3 解锁启用）</td><td>敌身印记层级视觉，层数越高越炽（接近 8「将燃」）</td></tr>
       <tr><td>2</td><td>自燃引爆</td><td>Vfx_JinYu_Detonate</td><td>满层火爆 AOE，按层数缩放</td></tr>
       <tr><td>3</td><td>短 / 长按引燃</td><td>Vfx_JinYu_Ignite_Tap/_Hold</td><td>洒火 / 扇区焰流</td></tr>
-      <tr><td>4</td><td>火区（小 / 大）</td><td>Vfx_JinYu_FireZone_S/_L</td><td>普攻 / 引燃 / 联动落下的火印区</td></tr>
+      <tr><td>4</td><td>火区（小 / 大）</td><td>Vfx_JinYu_FireZone_S/_L</td><td>普攻 / 引燃 / 联动 / 空攻落下的火印区</td></tr>
       <tr><td>5</td><td>联动入场青焰</td><td>Vfx_JinYu_Assist</td><td>切人入场横扫</td></tr>
       <tr><td>6</td><td>大招连环大引爆</td><td>Vfx_JinYu_Ult_Mass</td><td>全场余烬同拍连环炸</td></tr>
       <tr><td>7</td><td>余烬窗激活光效</td><td>Vfx_JinYu_EmberWindow</td><td>窗内角色 / 普攻强化视觉</td></tr>
+      <tr><td>8</td><td>完美闪避残影「灯影」</td><td>Vfx_JinYu_Dodge_Shadow</td><td>完美窗触发青焰残影（复用通用残影改色）</td></tr>
+      <tr><td>9</td><td>弹反反击焰火</td><td>Vfx_JinYu_Parry_Flame</td><td>弹反成功反推 + 一束反击焰火（复用通用弹反加焰）</td></tr>
+      <tr><td>10</td><td>空攻「落烬」</td><td>Vfx_JinYu_Jump_Land</td><td>滞空洒火印 + 落地一圈火区（复用火区 S 缩放）</td></tr>
+      <tr><td>11</td><td>C6 野燔连环蔓延</td><td>Vfx_JinYu_C6_Spread</td><td>火焰沿印记向全场带印敌人传导（C6 解锁）</td></tr>
     </tbody>
   </table>
 
@@ -3415,11 +3450,16 @@
     <thead><tr><th>#</th><th>音效</th><th>类型</th><th>备注</th></tr></thead>
     <tbody>
       <tr><td>1</td><td>普攻甩焰 / 砸地 Sfx_JinYu_Atk_01~04</td><td>SFX</td><td>必要</td></tr>
-      <tr><td>2</td><td>印记叠 / 满 8 层「将燃」预兆音 Sfx_JinYu_Mark/_MarkFull</td><td>SFX</td><td>必要（满层预兆是关键反馈）</td></tr>
+      <tr><td>2</td><td>印记叠 / 接近满层「将燃」预兆音 Sfx_JinYu_Mark/_MarkFull（满层阈值 8 · C3 后 10）</td><td>SFX</td><td>必要（满层预兆是关键反馈）</td></tr>
       <tr><td>3</td><td>自燃引爆 Sfx_JinYu_Detonate</td><td>SFX</td><td>必要</td></tr>
       <tr><td>4</td><td>长按引燃燃烧 loop Sfx_JinYu_Hold_Loop</td><td>SFX</td><td>必要</td></tr>
       <tr><td>5</td><td>大招焚天 + 连环炸 Sfx_JinYu_Ult</td><td>SFX</td><td>必要</td></tr>
       <tr><td>6</td><td>余烬窗开 / 窗内强化 Sfx_JinYu_Window</td><td>SFX</td><td>可选</td></tr>
+      <tr><td>7</td><td>短按引燃洒火 Sfx_JinYu_Ignite_Tap</td><td>SFX</td><td>可选（与长按 loop 区分手感）</td></tr>
+      <tr><td>8</td><td>弹反成功金属 + 焰爆 Sfx_JinYu_Parry</td><td>SFX</td><td>必要（黄光预警契约的听觉反馈；复用通用弹反加焰层）</td></tr>
+      <tr><td>9</td><td>联动入场横扫 Sfx_JinYu_Assist</td><td>SFX</td><td>可选（复用通用入场加焰层）</td></tr>
+      <tr><td>10</td><td>空攻落地 Sfx_JinYu_JumpLand</td><td>SFX</td><td>可选（复用通用落地加焰层）</td></tr>
+      <tr><td>11</td><td>完美闪避「灯影」</td><td>SFX</td><td>复用通用闪避音，不新增</td></tr>
     </tbody>
   </table>
 
@@ -3430,7 +3470,7 @@
     <tbody>
       <tr><td>1</td><td>炉火资源条</td><td>Hud_JinYu_Furnace</td><td>0–100% 炉火条 + ≥30% 长按门槛刻度（idle / 攒 / 满 / 耗）</td></tr>
       <tr><td>2</td><td>余烬窗计时</td><td>Hud_JinYu_EmberWindow</td><td>窗时长倒计 + 刷新闪烁（封顶提示）</td></tr>
-      <tr><td>3</td><td>印记层数标记</td><td>Hud_JinYu_MarkCount</td><td>敌人头顶印记层数，接近 8 高亮「将燃」</td></tr>
+      <tr><td>3</td><td>印记层数标记</td><td>Hud_JinYu_MarkCount</td><td>敌人头顶印记层数，接近满层（8 · C3 后 10）高亮「将燃」</td></tr>
       <tr><td>4</td><td>主动引燃提示（C2）</td><td>Hud_JinYu_ActiveIgnite</td><td>完美闪后「可手动引爆」窗提示</td></tr>
     </tbody>
   </table>
@@ -3455,21 +3495,22 @@
       <tr><td>2</td><td>引爆结算盒</td><td>Prefab_JinYu_DetonateHitbox</td><td>按层数缩放的 AOE 判定盒</td></tr>
       <tr><td>3</td><td>大招连环</td><td>Tl_JinYu_UltMass</td><td>全场带印敌人逐个引爆的连环时间线</td></tr>
       <tr><td>4</td><td>火区 tick</td><td>Prefab_JinYu_FireZoneTick</td><td>火区内周期叠印判定</td></tr>
+      <tr><td>5</td><td>C6 野燔连锁</td><td>Tl_JinYu_C6_Chain</td><td>沿印记逐个传导引爆的连锁时间线（C6）</td></tr>
     </tbody>
   </table>
 
   <aside class="note-aside" data-key="note-assets">
-    <div class="note-label">📝 评审备注 · 捌<span class="clear-btn" data-clear="note-assets">清空</span></div>
+    <div class="note-label">📝 评审备注 · 玖<span class="clear-btn" data-clear="note-assets">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
 
 <!-- ============================================================
-     玖 · 设计自检   🟢 通用必有
+     拾 · 设计自检   🟢 通用必有
      5 维质量自评(见 design-aesthetics.md § 一) + 元规则命中(见 meta-rules.md) + 垃圾箱(废弃方案留档)
      ============================================================ -->
 <section id="selfcheck">
-  <h2>玖 · 设计自检</h2>
+  <h2>拾 · 设计自检</h2>
 
   <h3>5 维质量自评</h3>
   <p style="font-size: 13px; color: var(--muted);">按 references/design-aesthetics.md § 一 的 5 维质量标尺自评（每维 1-5 分 + 一句话依据）。</p>
@@ -3479,7 +3520,7 @@
       <tr><td class="phase">辨识度</td><td>★★★★☆</td><td>「延迟引爆 / 满层自燃 / 连环炸」节奏在主 C 里独一份；视觉「悄悄铺 → 轰然连环」反差强。扣半星：DoT / 引燃流业界有近似手感参考。</td></tr>
       <tr><td class="phase">操作深度</td><td>★★★★☆</td><td>铺印分布 / 炉火节流 / 余烬窗续命 / 连环时机四层决策；C2 主动引燃再加「抢炸」维度。上手不难、上限高。</td></tr>
       <tr><td class="phase">爽点密度</td><td>★★★★★</td><td>「再铺一层让它自燃 vs 炉火不够要节流」的持续取舍 + 引爆喂引爆雪球被双上限夹住，张弛分明。</td></tr>
-      <tr><td class="phase">数值健康</td><td>★★★★☆</td><td>命座 +105% 健康、走叠层 / 暴击赛道避稀释、群战主场单体短板是主动取舍。扣半星：PVP 满命梯度临界（2.05×），需真实公式复核（见「柒」）。</td></tr>
+      <tr><td class="phase">数值健康</td><td>★★★★☆</td><td>命座 +105% 健康、走叠层 / 暴击赛道避稀释、群战主场单体短板是主动取舍。扣半星：PVP 满命梯度临界（2.05×），需真实公式复核（见「捌」§五）。</td></tr>
       <tr><td class="phase">落地成本</td><td>★★★☆☆</td><td>动作多复用通用集；新增主要在引燃长按 loop / 大招连环 / 印记叠层 VFX + 炉火/余烬窗/印记三套 HUD + 引爆按层缩放盒，程序量中等。</td></tr>
     </tbody>
   </table>
@@ -3488,8 +3529,8 @@
   <table>
     <thead><tr><th>元规则</th><th>命中场景</th></tr></thead>
     <tbody>
-      <tr><td>Snapshot vs Dynamic</td><td>印记 DoT / 引爆结算口径明确（建议引爆按「引爆瞬时层数 + 当时增伤」结算，dynamic）。已在「肆」标注。</td></tr>
-      <tr><td>资源条显式化</td><td>炉火条 / 余烬窗计时 / 印记层数全部 HUD 显式化（含「将燃」高亮）。见「捌·四」。</td></tr>
+      <tr><td>Snapshot vs Dynamic</td><td>印记 DoT / 引爆结算口径明确（引爆按「引爆时层数 ＋ 当刻增益」结算，dynamic）。已在「伍 · 资源系统」引爆产出行标注。</td></tr>
+      <tr><td>资源条显式化</td><td>炉火条 / 余烬窗计时 / 印记层数全部 HUD 显式化（含「将燃」高亮）。见「玖 · 资源清单」四、UI / HUD。</td></tr>
       <tr><td>防国民老婆 / buff 不破乘区</td><td>烬羽是主 C 非辅助，增伤走加法 bucket（被稀释、不独立乘区），不存在「独立乘子破平衡」。</td></tr>
       <tr><td>stack cap（防无限叠加）</td><td>印记 8（/10）层上限 + 引爆即清；炉火 0–100% 封顶 + 单向不返；余烬窗时长封顶。三处都有 cap。</td></tr>
       <tr><td>养成 0 命完整</td><td>C0 核心循环完整，C2/C6 是惊喜不是必备。</td></tr>
@@ -3508,7 +3549,7 @@
   </table>
 
   <aside class="note-aside" data-key="note-selfcheck">
-    <div class="note-label">📝 评审备注 · 玖<span class="clear-btn" data-clear="note-selfcheck">清空</span></div>
+    <div class="note-label">📝 评审备注 · 拾<span class="clear-btn" data-clear="note-selfcheck">清空</span></div>
     <div class="note-content" contenteditable="true"></div>
   </aside>
 </section>
@@ -5292,12 +5333,13 @@
       { id: 'positioning',     label: '壹 · 设计定位与哲学',     topLabel: '设计定位与哲学' },
       { id: 'mechanics',       label: '贰 · 核心机制',           topLabel: '核心机制' },
       { id: 'moveset',         label: '叁 · 招式详解',           topLabel: '招式详解' },
-      { id: 'resource-system', label: '肆 · 资源系统（深入）',     topLabel: '资源系统' },
-      { id: 'progression',     label: '伍 · 养成 / 命座',        topLabel: '养成 / 命座' },
-      { id: 'team',            label: '陆 · 配队协力',           topLabel: '配队协力' },
-      { id: 'numbers',         label: '柒 · 数值建模',           topLabel: '数值建模' },
-      { id: 'assets',          label: '捌 · 资源清单',           topLabel: '资源清单' },
-      { id: 'selfcheck',       label: '玖 · 设计自检',           topLabel: '设计自检' }
+      { id: 'team',            label: '肆 · 配队协力',           topLabel: '配队协力' },
+      { id: 'resource-system', label: '伍 · 资源系统（深入）',     topLabel: '资源系统' },
+      { id: 'progression',     label: '陆 · 养成 / 命座',        topLabel: '养成 / 命座' },
+      { id: 'stacking-audit',  label: '柒 · 属性投放与堆叠审计', topLabel: '属性投放与堆叠审计' },
+      { id: 'numbers',         label: '捌 · 数值建模',           topLabel: '数值建模' },
+      { id: 'assets',          label: '玖 · 资源清单',           topLabel: '资源清单' },
+      { id: 'selfcheck',       label: '拾 · 设计自检',           topLabel: '设计自检' }
     ];
 
     function cleanH3(h3) {

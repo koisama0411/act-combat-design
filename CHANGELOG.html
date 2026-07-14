@@ -57,6 +57,57 @@
   </header>
 
   <section class="ver">
+    <h2>v1.3 <span class="date">2026-07-13</span></h2>
+    <p class="tldr">本次主要：新增<strong>操作循环示意图规范</strong>（按键即节点 / 键帽 / ▶ 开始标记 / 冷热启动双入口 / 内外双环）+ <strong>效果养成范式升级</strong>（阅读顺序铁律 / <strong>属性堆叠审计</strong> / <strong>连点里程碑</strong> / 双峰形态口径 / 审计避坑清单）；三份样板（苍岚 ×2 / 烬羽）按新范式补图补审计。沉淀自一轮真实角色养成稿评审迭代。</p>
+    <div class="notice">
+      <p><strong>对使用者</strong>：pull 后<strong>无需操作</strong> —— 新增 1 个 reference + 范式细化 + 样板增图，既有流程不变。无破坏性变更。</p>
+    </div>
+
+    <div class="group">
+      <span class="tag add">新增 Added</span>
+      <ul>
+        <li><strong>操作循环示意图规范</strong> —— <code>references/operation-loop-diagram.md</code>：<strong>按键即节点</strong>（键帽五语义色：核心技蓝 / 爆发金 / 填充灰 / 防御青 / 协作粉）+ ▶ 开始标记 + <strong>冷启 / 热启双入口</strong> + <strong>内圈维持 ＋ 外圈爆发双环</strong>（含「维持工具箱」与「卡拍」范式）+ 排版铁律（网格对齐 / 少折线 / 标签不遮挡 / <strong>美观优先</strong>）。出图规则按文档规格分：<strong>纯战斗设计分稿只出 C0</strong>；养成稿 / 完整稿出 <strong>C0 ＋ 满配对照</strong>（满配图展示「养成买到的操作变化」）。</li>
+        <li><strong>属性堆叠审计范式</strong> —— <code>effect-progression-design.md</code> § 三：同属性跨来源（技能效果 ＋ 被动 ＋ 命座 ＋ 套装）<strong>极限同刻</strong>审计 —— 逐线极限构成 + 兜底类别（转化上限 / 幂衰减 / 行为限幅 / 单向阀 / 窗口时限，有几条写几条）+ 一句整体判定 + 极限单发校验；附 5 条审计避坑（同轴撞车 / 定位越界 / 入口过多 / 永续漏洞 / 演出冲突）。</li>
+        <li><strong>连点里程碑视角（示例 ／ 推荐，节奏按项目定）</strong> —— 同上 § 二：按<strong>你项目玩家的实际购买节奏</strong>画累计增益（分包由项目商业化设计定，「1+2 连点 / 3+4 连点 / 直奔收官」为常见 gacha 示例），每个连点包标注主题 + 同轴检查。</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <span class="tag chg">变更 Changed</span>
+      <ul>
+        <li><strong>效果养成范式 7 章按阅读顺序重排</strong> —— <strong>属性投放章必须排在技能附带效果与命座 / 养成物之后</strong>（它汇总的正是前两处的投放）；操作循环图上移到壹章。</li>
+        <li><strong>双峰形态（示例 ／ 推荐口径，按项目定）</strong> —— 业界 gacha 常见「拐点 ＋ 收官」双峰（E2 / E6 付费节奏），并非必须逐级严格递增；具体形态按项目付费哲学定，通用提示是单峰过陡（单段 >35~40%）有「X 命起玩」舆论风险。</li>
+        <li><strong>数值建模硬标准 +1 项</strong> —— <code>design-doc-structure.md</code>：<strong>属性投放与堆叠审计</strong>成为必配项（gacha 另配连点里程碑）。</li>
+        <li><strong>完整稿贰章操作循环图规格</strong> —— 按 <code>operation-loop-diagram.md</code> 出 <strong>C0 ＋ 满配对照两张</strong>；分稿战斗设计稿只出 C0。</li>
+        <li><strong>三份样板按新范式升级</strong> —— 苍岚战斗设计稿补 C0 键帽循环图；苍岚养成稿升级为 C0 / 满配对照 ＋ 属性堆叠审计 ＋ 连点里程碑；烬羽完整稿升级为 C0 / 满配对照 ＋ 属性投放与堆叠审计章（含投放表 ＋ 极限堆叠横条图）。</li>
+        <li><strong>完整稿 9 章序调整</strong> —— 配队协力前移至<strong>肆</strong>（战斗行为与招式一脉，且让「养成命座 → 数值建模」相邻），资源系统改伍、养成命座改陆；模板 <code>blank-character-design-doc.html</code> 与样板烬羽同步（section 顺序 / SECTIONS / 评审备注编号 / 交叉引用）。</li>
+        <li><strong>循环图「拓扑先行」铁律</strong> —— <code>operation-loop-diagram.md</code>：拓扑必须由角色机制推导（跑道型 / 自动环型 / 计量池型 / 双环型…），禁止套用他角图形，铁律扩展到所有示意图（资源流转 / 堆叠 / 数值曲线同样不套皮换字）；样板烬羽、苍岚循环图均按各自机制重画（烬羽「自动自燃环 ＋ 按键加速器」、苍岚「势计量池 ＋ 按层出口」）。</li>
+        <li><strong>样板阅读顺序修正</strong> —— 苍岚养成稿操作循环图自伍章上移到壹章（先看循环，再看往循环上挂什么）；苍岚战斗设计稿移植图表 lightbox（此前缺失，插图不可点击放大）。</li>
+        <li><strong>属性投放与堆叠审计独立成章</strong> —— 完整稿由 9 章升为 <strong>10 章</strong>（新柒章，位于养成命座与数值建模之间）；模板 / 样板烬羽 / <code>design-doc-structure.md</code> 10 章表同步重编号；分稿养成稿维持在属性章内。苍岚投放表升级为「谁吃到 × 属性 × 来源与量」＋「面板词条优先级」双表。</li>
+        <li><strong>样板图表评审级排版精修</strong> —— 循环图按各自机制拓扑重画并做评审级排版（箭头对中 ／ 汇入圆点 ／ 间距留足），堆叠横条图按专业规格出图（网格 ＋ 坐标轴 ＋ 图例、标签不越界）。</li>
+        <li><strong>堆叠审计呈现升级「五件套」</strong> —— 投放表 → 来源构成横条图 → 📐 怎么算 / 为什么 / 结果 三问框 → 极限同刻判定表 → 兜底机制清单 ＋ 整体判定醒目条（<code>.philosophy</code>，不再淹在小字里）。苍岚补来源构成图与兜底清单，烬羽判定表补齐算式、兜底独立成块；模板 / 范式文档同步。</li>
+        <li><strong>诚实精准铁律与审计口径细化</strong> —— design-doc-structure 顶部新增 🔴 <strong>诚实精准铁律</strong>（一切内容按实际设计推导：有多少写多少、不多编不少写，结构底线 ＝ 该有的都有 ＋ 阅读顺序正确）；兜底机制明确「有几条写几条，别硬凑」、极限单发校验明确<strong>同招对比</strong>口径；<strong>连点节奏表</strong>入养成 / 命座章（与数值章里程碑两处呈现，按项目商业化定）；两份样板及 md 源稿按铁律复核修正。</li>
+        <li><strong>三问注解统一分行式</strong> —— 所有「📐 怎么算 / 为什么 / (过程 /) 结果」注解统一为 anno-box 分行注解框（标题行 ＋ 每问一行）；摆放规则：有卡片承载的放进卡片内（与 SVG 同卡），无卡片承载的独立成块；样板同步。</li>
+        <li><strong>样板双向诚实审计复核（编造 ↔ 遗漏）</strong> —— 对两份样板做「引用处 vs 定义处逐条核对 ＋ 设计元素反查下游落点」的双向审计，修复口径矛盾与覆盖缺口 38 项（审计线补全、循环图冷 ／ 热双入口、资产清单补齐、失效交叉引用清零等），样板与 md 源稿全量对齐。</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <span class="tag fix">修复 Fixed</span>
+      <ul>
+        <li>无破坏性修复；本次以范式 / 样板补全为主。</li>
+      </ul>
+    </div>
+
+    <div class="files">
+      <div class="ftitle">📁 本次涉及文件</div>
+      <p><span class="fk add">新增 1</span><code>references/operation-loop-diagram.md</code></p>
+      <p><span class="fk chg">修改 13</span><code>SKILL.md</code> · <code>README.md</code> · <code>CHANGELOG.md</code> + 本页 · <code>references/effect-progression-design.md</code> · <code>references/design-doc-structure.md</code> · <code>templates/blank-character-design-doc.html</code> · <code>cang-lan/</code> 两份 html + 两份 md · <code>jin-yu/</code> html + md</p>
+      <p><span class="fk del">删除 0</span>无</p>
+    </div>
+  </section>
+
+  <section class="ver">
     <h2>v1.2 <span class="date">2026-06-23</span></h2>
     <p class="tldr">本次主要：新增<strong>完整角色稿模板</strong> + <strong>完整稿满配样板「烬羽」</strong>，并把「角色设计稿」明确成<strong>分稿 / 完整稿两种规格</strong> + <strong>文件命名规范</strong> + <strong>数值建模硬标准</strong>；元规则 42 → 46 条、角色原型库去项目脱敏、只保留业界 F–Q 12 种。</p>
     <div class="notice">
